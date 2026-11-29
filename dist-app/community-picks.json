@@ -1,6 +1,6 @@
 {
  "schema": "yomu.community-picks/1",
- "generatedAt": "2026-11-28T12:52:44.777Z",
+ "generatedAt": "2026-11-29T13:13:18.892Z",
  "sources": {
   "anilist": {
    "ok": true,
@@ -374,7 +374,7 @@
     "mangaupdates": {
      "strength": 0.8125,
      "rank": 25,
-     "note": "8.43/10 from 858 MangaUpdates readers",
+     "note": "8.43/10 from 859 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/18xbor6/who-made-me-a-princess"
     }
    },
@@ -652,6 +652,30 @@
    "total": 1.808
   },
   {
+   "title": "The Stellar Swordmaster",
+   "signals": {
+    "anilist": {
+     "strength": 0.595,
+     "rank": 27,
+     "note": "Rated highly by AniList readers"
+    },
+    "mangaupdates": {
+     "strength": 0.535,
+     "rank": 62,
+     "note": "8.22/10 from 316 MangaUpdates readers",
+     "link": "https://www.mangaupdates.com/series/cnro3u3/the-stellar-swordmaster"
+    }
+   },
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx170400-yMIuOIboWuoO.jpg",
+   "category": "manhwa",
+   "year": 2023,
+   "anilistId": 170400,
+   "malId": 163116,
+   "score": 83,
+   "agree": 2,
+   "total": 1.808
+  },
+  {
    "title": "Kono Oto Tomare!",
    "signals": {
     "anilist": {
@@ -672,30 +696,6 @@
    "anilistId": 75143,
    "malId": 45143,
    "score": 88,
-   "agree": 2,
-   "total": 1.784
-  },
-  {
-   "title": "The Stellar Swordmaster",
-   "signals": {
-    "anilist": {
-     "strength": 0.58,
-     "rank": 28,
-     "note": "Rated highly by AniList readers"
-    },
-    "mangaupdates": {
-     "strength": 0.535,
-     "rank": 62,
-     "note": "8.22/10 from 315 MangaUpdates readers",
-     "link": "https://www.mangaupdates.com/series/cnro3u3/the-stellar-swordmaster"
-    }
-   },
-   "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx170400-yMIuOIboWuoO.jpg",
-   "category": "manhwa",
-   "year": 2023,
-   "anilistId": 170400,
-   "malId": 163116,
-   "score": 83,
    "agree": 2,
    "total": 1.784
   },
@@ -775,8 +775,8 @@
    "title": "The Extra’s Academy Survival Guide",
    "signals": {
     "anilist": {
-     "strength": 0.4,
-     "rank": 40,
+     "strength": 0.385,
+     "rank": 41,
      "note": "Rated highly by AniList readers"
     },
     "mangaupdates": {
@@ -793,7 +793,7 @@
    "malId": 166865,
    "score": 82,
    "agree": 2,
-   "total": 1.256
+   "total": 1.232
   },
   {
    "title": "Berserk",
@@ -1482,7 +1482,7 @@
     "mangaupdates": {
      "strength": 0.925,
      "rank": 10,
-     "note": "8.63/10 from 256 MangaUpdates readers",
+     "note": "8.63/10 from 257 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/ohzywgh/trapped-haemuri"
     }
    },
@@ -1564,7 +1564,7 @@
    "year": 2025,
    "anilistId": 188249,
    "malId": null,
-   "score": 83,
+   "score": 84,
    "agree": 1,
    "total": 0.91
   },
@@ -1666,7 +1666,7 @@
     "mangaupdates": {
      "strength": 0.895,
      "rank": 14,
-     "note": "8.57/10 from 289 MangaUpdates readers",
+     "note": "8.57/10 from 290 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/ss6fu0x/legroom"
     }
    },
