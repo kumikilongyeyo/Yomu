@@ -1,6 +1,6 @@
 {
  "schema": "yomu.community-picks/1",
- "generatedAt": "2026-11-29T13:13:18.892Z",
+ "generatedAt": "2026-11-30T15:12:29.455Z",
  "sources": {
   "anilist": {
    "ok": true,
@@ -23,7 +23,7 @@
   }
  },
  "counts": {
-  "works": 374,
+  "works": 373,
   "picks": 120
  },
  "picks": [
@@ -110,7 +110,7 @@
     "mangaupdates": {
      "strength": 0.985,
      "rank": 2,
-     "note": "8.65/10 from 471 MangaUpdates readers",
+     "note": "8.65/10 from 472 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/85fhu9e/here-u-are"
     }
    },
@@ -583,13 +583,13 @@
    "title": "I Shall Master this Family!",
    "signals": {
     "anilist": {
-     "strength": 0.505,
-     "rank": 33,
+     "strength": 0.49,
+     "rank": 34,
      "note": "Rated highly by AniList readers"
     },
     "mangaupdates": {
-     "strength": 0.73,
-     "rank": 36,
+     "strength": 0.7375,
+     "rank": 35,
      "note": "8.37/10 from 485 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/rez09u5/i-shall-master-this-family"
     }
@@ -601,7 +601,7 @@
    "malId": 147692,
    "score": 82,
    "agree": 2,
-   "total": 1.976
+   "total": 1.964
   },
   {
    "title": "See You in My 19th Life",
@@ -662,7 +662,7 @@
     "mangaupdates": {
      "strength": 0.535,
      "rank": 62,
-     "note": "8.22/10 from 316 MangaUpdates readers",
+     "note": "8.22/10 from 317 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/cnro3u3/the-stellar-swordmaster"
     }
    },
@@ -732,8 +732,8 @@
      "note": "Widely read on AniList"
     },
     "mangaupdates": {
-     "strength": 0.6925,
-     "rank": 41,
+     "strength": 0.7,
+     "rank": 40,
      "note": "8.33/10 from 846 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/d5ohj6w/the-reason-why-raeliana-ended-up-at-the-duke-s-mansion"
     }
@@ -745,7 +745,7 @@
    "malId": 118646,
    "score": 81,
    "agree": 2,
-   "total": 1.604
+   "total": 1.616
   },
   {
    "title": "How to Win My Husband Over",
@@ -1335,7 +1335,7 @@
     "mangaupdates": {
      "strength": 0.94,
      "rank": 8,
-     "note": "8.66/10 from 1,688 MangaUpdates readers",
+     "note": "8.66/10 from 1,687 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/7so3t9i/annarasumanara"
     }
    },
@@ -1905,7 +1905,7 @@
     "mangaupdates": {
      "strength": 0.865,
      "rank": 18,
-     "note": "8.49/10 from 308 MangaUpdates readers",
+     "note": "8.49/10 from 309 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/8bsumye/you-get-me-going"
     }
    },
