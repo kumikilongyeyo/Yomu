@@ -1,6 +1,6 @@
 {
  "schema": "yomu.community-picks/1",
- "generatedAt": "2026-11-30T15:12:29.455Z",
+ "generatedAt": "2026-12-01T22:28:52.374Z",
  "sources": {
   "anilist": {
    "ok": true,
@@ -23,7 +23,7 @@
   }
  },
  "counts": {
-  "works": 373,
+  "works": 374,
   "picks": 120
  },
  "picks": [
@@ -38,7 +38,7 @@
     "mangaupdates": {
      "strength": 1,
      "rank": 0,
-     "note": "9.06/10 from 345 MangaUpdates readers",
+     "note": "9.07/10 from 346 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/5rxs1es/on-the-way-to-meet-mom"
     }
    },
@@ -86,7 +86,7 @@
     "mangaupdates": {
      "strength": 0.9775,
      "rank": 3,
-     "note": "8.82/10 from 964 MangaUpdates readers",
+     "note": "8.82/10 from 965 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/n50wl4o/omniscient-reader"
     }
    },
@@ -172,6 +172,30 @@
    "total": 2.972
   },
   {
+   "title": "The Knight Only Lives Today",
+   "signals": {
+    "anilist": {
+     "strength": 0.91,
+     "rank": 6,
+     "note": "Rated highly by AniList readers"
+    },
+    "mangaupdates": {
+     "strength": 0.94,
+     "rank": 8,
+     "note": "8.64/10 from 428 MangaUpdates readers",
+     "link": "https://www.mangaupdates.com/series/gcls85m/the-knight-only-lives-today"
+    }
+   },
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx177706-3r8dnAr8Prjq.jpg",
+   "category": "manhwa",
+   "year": 2024,
+   "anilistId": 177706,
+   "malId": 170427,
+   "score": 85,
+   "agree": 2,
+   "total": 2.96
+  },
+  {
    "title": "Tales of Demons and Gods",
    "signals": {
     "anilist": {
@@ -194,30 +218,6 @@
    "score": 77,
    "agree": 2,
    "total": 2.96
-  },
-  {
-   "title": "The Knight Only Lives Today",
-   "signals": {
-    "anilist": {
-     "strength": 0.91,
-     "rank": 6,
-     "note": "Rated highly by AniList readers"
-    },
-    "mangaupdates": {
-     "strength": 0.9325,
-     "rank": 9,
-     "note": "8.64/10 from 428 MangaUpdates readers",
-     "link": "https://www.mangaupdates.com/series/gcls85m/the-knight-only-lives-today"
-    }
-   },
-   "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx177706-3r8dnAr8Prjq.jpg",
-   "category": "manhwa",
-   "year": 2024,
-   "anilistId": 177706,
-   "malId": 170427,
-   "score": 85,
-   "agree": 2,
-   "total": 2.948
   },
   {
    "title": "Chang Ge Xing",
@@ -484,6 +484,30 @@
    "total": 2.192
   },
   {
+   "title": "Noblesse",
+   "signals": {
+    "anilist": {
+     "strength": 0.43,
+     "rank": 38,
+     "note": "Widely read on AniList"
+    },
+    "mangaupdates": {
+     "strength": 0.91,
+     "rank": 12,
+     "note": "8.57/10 from 2,377 MangaUpdates readers",
+     "link": "https://www.mangaupdates.com/series/snvji36/noblesse"
+    }
+   },
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx59983-cfSjrRxuAlAD.png",
+   "category": "manhwa",
+   "year": 2007,
+   "anilistId": 59983,
+   "malId": 29983,
+   "score": 76,
+   "agree": 2,
+   "total": 2.144
+  },
+  {
    "title": "Teenage Mercenary",
    "signals": {
     "anilist": {
@@ -504,30 +528,6 @@
    "anilistId": 126297,
    "malId": 146966,
    "score": 79,
-   "agree": 2,
-   "total": 2.132
-  },
-  {
-   "title": "Noblesse",
-   "signals": {
-    "anilist": {
-     "strength": 0.43,
-     "rank": 38,
-     "note": "Widely read on AniList"
-    },
-    "mangaupdates": {
-     "strength": 0.9025,
-     "rank": 13,
-     "note": "8.57/10 from 2,376 MangaUpdates readers",
-     "link": "https://www.mangaupdates.com/series/snvji36/noblesse"
-    }
-   },
-   "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx59983-cfSjrRxuAlAD.png",
-   "category": "manhwa",
-   "year": 2007,
-   "anilistId": 59983,
-   "malId": 29983,
-   "score": 76,
    "agree": 2,
    "total": 2.132
   },
@@ -612,9 +612,9 @@
      "note": "Rated highly by AniList readers"
     },
     "mangaupdates": {
-     "strength": 0.9175,
-     "rank": 11,
-     "note": "8.62/10 from 373 MangaUpdates readers",
+     "strength": 0.925,
+     "rank": 10,
+     "note": "8.62/10 from 374 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/q4a6wba/see-you-in-my-19th-life"
     }
    },
@@ -625,7 +625,7 @@
    "malId": 147062,
    "score": 81,
    "agree": 2,
-   "total": 1.892
+   "total": 1.904
   },
   {
    "title": "Dorohedoro",
@@ -734,7 +734,7 @@
     "mangaupdates": {
      "strength": 0.7,
      "rank": 40,
-     "note": "8.33/10 from 846 MangaUpdates readers",
+     "note": "8.33/10 from 848 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/d5ohj6w/the-reason-why-raeliana-ended-up-at-the-duke-s-mansion"
     }
    },
@@ -1316,32 +1316,13 @@
     "mangaupdates": {
      "strength": 0.94,
      "rank": 8,
-     "note": "8.76/10 from 1,860 MangaUpdates readers",
+     "note": "8.76/10 from 1,861 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/ktr1ti2/20-seiki-shounen"
     }
    },
    "cover": "",
    "category": "manga",
    "year": 1999,
-   "anilistId": null,
-   "malId": null,
-   "score": null,
-   "agree": 1,
-   "total": 0.94
-  },
-  {
-   "title": "Annarasumanara",
-   "signals": {
-    "mangaupdates": {
-     "strength": 0.94,
-     "rank": 8,
-     "note": "8.66/10 from 1,687 MangaUpdates readers",
-     "link": "https://www.mangaupdates.com/series/7so3t9i/annarasumanara"
-    }
-   },
-   "cover": "",
-   "category": "manhwa",
-   "year": 2010,
    "anilistId": null,
    "malId": null,
    "score": null,
@@ -1361,6 +1342,25 @@
    "cover": "",
    "category": "manga",
    "year": 2009,
+   "anilistId": null,
+   "malId": null,
+   "score": null,
+   "agree": 1,
+   "total": 0.9325
+  },
+  {
+   "title": "Trapped (Haemuri)",
+   "signals": {
+    "mangaupdates": {
+     "strength": 0.9325,
+     "rank": 9,
+     "note": "8.63/10 from 257 MangaUpdates readers",
+     "link": "https://www.mangaupdates.com/series/ohzywgh/trapped-haemuri"
+    }
+   },
+   "cover": "",
+   "category": "manhwa",
+   "year": 2019,
    "anilistId": null,
    "malId": null,
    "score": null,
@@ -1470,25 +1470,6 @@
    "cover": "",
    "category": "manga",
    "year": 2011,
-   "anilistId": null,
-   "malId": null,
-   "score": null,
-   "agree": 1,
-   "total": 0.925
-  },
-  {
-   "title": "Trapped (Haemuri)",
-   "signals": {
-    "mangaupdates": {
-     "strength": 0.925,
-     "rank": 10,
-     "note": "8.63/10 from 257 MangaUpdates readers",
-     "link": "https://www.mangaupdates.com/series/ohzywgh/trapped-haemuri"
-    }
-   },
-   "cover": "",
-   "category": "manhwa",
-   "year": 2019,
    "anilistId": null,
    "malId": null,
    "score": null,
@@ -1607,6 +1588,25 @@
    "total": 0.9025
   },
   {
+   "title": "Legroom",
+   "signals": {
+    "mangaupdates": {
+     "strength": 0.9025,
+     "rank": 13,
+     "note": "8.57/10 from 290 MangaUpdates readers",
+     "link": "https://www.mangaupdates.com/series/ss6fu0x/legroom"
+    }
+   },
+   "cover": "",
+   "category": "manhwa",
+   "year": 2024,
+   "anilistId": null,
+   "malId": null,
+   "score": null,
+   "agree": 1,
+   "total": 0.9025
+  },
+  {
    "title": "Koimonogatari: Love Tale",
    "signals": {
     "anilist": {
@@ -1661,18 +1661,18 @@
    "total": 0.895
   },
   {
-   "title": "Legroom",
+   "title": "Annarasumanara",
    "signals": {
     "mangaupdates": {
      "strength": 0.895,
      "rank": 14,
-     "note": "8.57/10 from 290 MangaUpdates readers",
-     "link": "https://www.mangaupdates.com/series/ss6fu0x/legroom"
+     "note": "8.56/10 from 1,688 MangaUpdates readers",
+     "link": "https://www.mangaupdates.com/series/7so3t9i/annarasumanara"
     }
    },
    "cover": "",
    "category": "manhwa",
-   "year": 2024,
+   "year": 2010,
    "anilistId": null,
    "malId": null,
    "score": null,
@@ -1905,7 +1905,7 @@
     "mangaupdates": {
      "strength": 0.865,
      "rank": 18,
-     "note": "8.49/10 from 309 MangaUpdates readers",
+     "note": "8.49/10 from 310 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/8bsumye/you-get-me-going"
     }
    },
