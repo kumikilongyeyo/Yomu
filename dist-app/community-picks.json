@@ -1,6 +1,6 @@
 {
  "schema": "yomu.community-picks/1",
- "generatedAt": "2026-12-03T03:41:10.947Z",
+ "generatedAt": "2026-12-04T05:06:53.473Z",
  "sources": {
   "anilist": {
    "ok": true,
@@ -23,7 +23,7 @@
   }
  },
  "counts": {
-  "works": 374,
+  "works": 373,
   "picks": 120
  },
  "picks": [
@@ -38,7 +38,7 @@
     "mangaupdates": {
      "strength": 1,
      "rank": 0,
-     "note": "9.06/10 from 346 MangaUpdates readers",
+     "note": "9.07/10 from 346 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/5rxs1es/on-the-way-to-meet-mom"
     }
    },
@@ -47,7 +47,7 @@
    "year": 2024,
    "anilistId": 187189,
    "malId": 178182,
-   "score": 88,
+   "score": 89,
    "agree": 2,
    "total": 3.176
   },
@@ -775,8 +775,8 @@
    "title": "The Extra’s Academy Survival Guide",
    "signals": {
     "anilist": {
-     "strength": 0.385,
-     "rank": 41,
+     "strength": 0.4,
+     "rank": 40,
      "note": "Rated highly by AniList readers"
     },
     "mangaupdates": {
@@ -793,7 +793,7 @@
    "malId": 166865,
    "score": 82,
    "agree": 2,
-   "total": 1.232
+   "total": 1.256
   },
   {
    "title": "Berserk",
@@ -910,7 +910,7 @@
     "mangaupdates": {
      "strength": 0.9925,
      "rank": 1,
-     "note": "9.02/10 from 285 MangaUpdates readers",
+     "note": "9.02/10 from 286 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/pa8eq28/reunion-2coin"
     }
    },
@@ -1593,7 +1593,7 @@
     "mangaupdates": {
      "strength": 0.9025,
      "rank": 13,
-     "note": "8.57/10 from 290 MangaUpdates readers",
+     "note": "8.57/10 from 291 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/ss6fu0x/legroom"
     }
    },
@@ -2310,7 +2310,7 @@
     "mangaupdates": {
      "strength": 0.82,
      "rank": 24,
-     "note": "8.45/10 from 431 MangaUpdates readers",
+     "note": "8.45/10 from 430 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/utubdan/roxana"
     }
    },
