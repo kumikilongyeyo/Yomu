@@ -1,6 +1,6 @@
 {
  "schema": "yomu.community-picks/1",
- "generatedAt": "2026-12-04T05:06:53.473Z",
+ "generatedAt": "2026-12-05T13:11:54.774Z",
  "sources": {
   "anilist": {
    "ok": true,
@@ -62,7 +62,7 @@
     "mangaupdates": {
      "strength": 0.9925,
      "rank": 1,
-     "note": "8.96/10 from 1,946 MangaUpdates readers",
+     "note": "8.96/10 from 1,947 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/su6blie/vagabond"
     }
    },
@@ -134,7 +134,7 @@
     "mangaupdates": {
      "strength": 1,
      "rank": 0,
-     "note": "8.96/10 from 1,898 MangaUpdates readers",
+     "note": "8.96/10 from 1,899 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/pklldyu/slam-dunk"
     }
    },
@@ -148,30 +148,6 @@
    "total": 2.984
   },
   {
-   "title": "Solo Leveling",
-   "signals": {
-    "anilist": {
-     "strength": 1,
-     "rank": 0,
-     "note": "Widely read on AniList"
-    },
-    "mangaupdates": {
-     "strength": 0.8575,
-     "rank": 19,
-     "note": "8.47/10 from 2,328 MangaUpdates readers",
-     "link": "https://www.mangaupdates.com/series/6z1uqw7/solo-leveling"
-    }
-   },
-   "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx105398-b673Vt5ZSuz3.jpg",
-   "category": "manhwa",
-   "year": 2018,
-   "anilistId": 105398,
-   "malId": 121496,
-   "score": 84,
-   "agree": 2,
-   "total": 2.972
-  },
-  {
    "title": "The Knight Only Lives Today",
    "signals": {
     "anilist": {
@@ -182,7 +158,7 @@
     "mangaupdates": {
      "strength": 0.94,
      "rank": 8,
-     "note": "8.64/10 from 428 MangaUpdates readers",
+     "note": "8.64/10 from 429 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/gcls85m/the-knight-only-lives-today"
     }
    },
@@ -192,6 +168,30 @@
    "anilistId": 177706,
    "malId": 170427,
    "score": 85,
+   "agree": 2,
+   "total": 2.96
+  },
+  {
+   "title": "Solo Leveling",
+   "signals": {
+    "anilist": {
+     "strength": 1,
+     "rank": 0,
+     "note": "Widely read on AniList"
+    },
+    "mangaupdates": {
+     "strength": 0.85,
+     "rank": 20,
+     "note": "8.47/10 from 2,328 MangaUpdates readers",
+     "link": "https://www.mangaupdates.com/series/6z1uqw7/solo-leveling"
+    }
+   },
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx105398-b673Vt5ZSuz3.jpg",
+   "category": "manhwa",
+   "year": 2018,
+   "anilistId": 105398,
+   "malId": 121496,
+   "score": 84,
    "agree": 2,
    "total": 2.96
   },
@@ -254,7 +254,7 @@
     "mangaupdates": {
      "strength": 0.835,
      "rank": 22,
-     "note": "7.85/10 from 318 MangaUpdates readers",
+     "note": "7.85/10 from 319 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/1ooc3x6/the-devil-butler"
     }
    },
@@ -278,7 +278,7 @@
     "mangaupdates": {
      "strength": 0.9625,
      "rank": 5,
-     "note": "8.71/10 from 827 MangaUpdates readers",
+     "note": "8.71/10 from 828 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/1vhzf5i/villains-are-destined-to-die"
     }
    },
@@ -290,30 +290,6 @@
    "score": 84,
    "agree": 2,
    "total": 2.852
-  },
-  {
-   "title": "The Horizon",
-   "signals": {
-    "anilist": {
-     "strength": 0.91,
-     "rank": 6,
-     "note": "Widely read on AniList"
-    },
-    "mangaupdates": {
-     "strength": 0.7825,
-     "rank": 29,
-     "note": "8.38/10 from 287 MangaUpdates readers",
-     "link": "https://www.mangaupdates.com/series/42udii9/the-horizon"
-    }
-   },
-   "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx100568-4BC0PsdwU4bL.png",
-   "category": "manhwa",
-   "year": 2016,
-   "anilistId": 100568,
-   "malId": 125036,
-   "score": 85,
-   "agree": 2,
-   "total": 2.708
   },
   {
    "title": "I Am The Fated Villain",
@@ -338,6 +314,30 @@
    "score": 77,
    "agree": 2,
    "total": 2.708
+  },
+  {
+   "title": "The Horizon",
+   "signals": {
+    "anilist": {
+     "strength": 0.91,
+     "rank": 6,
+     "note": "Widely read on AniList"
+    },
+    "mangaupdates": {
+     "strength": 0.67,
+     "rank": 44,
+     "note": "8.3/10 from 289 MangaUpdates readers",
+     "link": "https://www.mangaupdates.com/series/42udii9/the-horizon"
+    }
+   },
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx100568-4BC0PsdwU4bL.png",
+   "category": "manhwa",
+   "year": 2016,
+   "anilistId": 100568,
+   "malId": 125036,
+   "score": 85,
+   "agree": 2,
+   "total": 2.528
   },
   {
    "title": "Haikyu!!",
@@ -412,6 +412,30 @@
    "total": 2.324
   },
   {
+   "title": "Myst, Might, Mayhem",
+   "signals": {
+    "anilist": {
+     "strength": 0.715,
+     "rank": 19,
+     "note": "Rated highly by AniList readers"
+    },
+    "mangaupdates": {
+     "strength": 0.6775,
+     "rank": 43,
+     "note": "8.31/10 from 311 MangaUpdates readers",
+     "link": "https://www.mangaupdates.com/series/ulhdzmu/myst-might-mayhem"
+    }
+   },
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx175946-2JKP3rRr3LMa.jpg",
+   "category": "manhwa",
+   "year": 2024,
+   "anilistId": 175946,
+   "malId": 168980,
+   "score": 83,
+   "agree": 2,
+   "total": 2.228
+  },
+  {
    "title": "Martial Peak",
    "signals": {
     "anilist": {
@@ -436,30 +460,6 @@
    "total": 2.228
   },
   {
-   "title": "Myst, Might, Mayhem",
-   "signals": {
-    "anilist": {
-     "strength": 0.715,
-     "rank": 19,
-     "note": "Rated highly by AniList readers"
-    },
-    "mangaupdates": {
-     "strength": 0.67,
-     "rank": 44,
-     "note": "8.31/10 from 311 MangaUpdates readers",
-     "link": "https://www.mangaupdates.com/series/ulhdzmu/myst-might-mayhem"
-    }
-   },
-   "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx175946-2JKP3rRr3LMa.jpg",
-   "category": "manhwa",
-   "year": 2024,
-   "anilistId": 175946,
-   "malId": 168980,
-   "score": 83,
-   "agree": 2,
-   "total": 2.216
-  },
-  {
    "title": "Absolute Regression",
    "signals": {
     "anilist": {
@@ -468,9 +468,9 @@
      "note": "Rated highly by AniList readers"
     },
     "mangaupdates": {
-     "strength": 0.85,
-     "rank": 20,
-     "note": "8.47/10 from 286 MangaUpdates readers",
+     "strength": 0.8575,
+     "rank": 19,
+     "note": "8.48/10 from 287 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/xutrph6/absolute-regression"
     }
    },
@@ -481,7 +481,7 @@
    "malId": 172750,
    "score": 82,
    "agree": 2,
-   "total": 2.192
+   "total": 2.204
   },
   {
    "title": "Noblesse",
@@ -583,13 +583,13 @@
    "title": "I Shall Master this Family!",
    "signals": {
     "anilist": {
-     "strength": 0.49,
-     "rank": 34,
+     "strength": 0.475,
+     "rank": 35,
      "note": "Rated highly by AniList readers"
     },
     "mangaupdates": {
-     "strength": 0.7375,
-     "rank": 35,
+     "strength": 0.745,
+     "rank": 34,
      "note": "8.37/10 from 485 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/rez09u5/i-shall-master-this-family"
     }
@@ -601,7 +601,7 @@
    "malId": 147692,
    "score": 82,
    "agree": 2,
-   "total": 1.964
+   "total": 1.952
   },
   {
    "title": "See You in My 19th Life",
@@ -732,8 +732,8 @@
      "note": "Widely read on AniList"
     },
     "mangaupdates": {
-     "strength": 0.7,
-     "rank": 40,
+     "strength": 0.7075,
+     "rank": 39,
      "note": "8.33/10 from 848 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/d5ohj6w/the-reason-why-raeliana-ended-up-at-the-duke-s-mansion"
     }
@@ -745,14 +745,14 @@
    "malId": 118646,
    "score": 81,
    "agree": 2,
-   "total": 1.616
+   "total": 1.628
   },
   {
    "title": "How to Win My Husband Over",
    "signals": {
     "anilist": {
-     "strength": 0.325,
-     "rank": 45,
+     "strength": 0.34,
+     "rank": 44,
      "note": "Rated highly by AniList readers"
     },
     "mangaupdates": {
@@ -769,7 +769,7 @@
    "malId": 148234,
    "score": 82,
    "agree": 2,
-   "total": 1.412
+   "total": 1.436
   },
   {
    "title": "The Extra’s Academy Survival Guide",
@@ -1316,7 +1316,7 @@
     "mangaupdates": {
      "strength": 0.94,
      "rank": 8,
-     "note": "8.76/10 from 1,861 MangaUpdates readers",
+     "note": "8.76/10 from 1,862 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/ktr1ti2/20-seiki-shounen"
     }
    },
@@ -1777,7 +1777,7 @@
     "mangaupdates": {
      "strength": 0.8725,
      "rank": 17,
-     "note": "8.7/10 from 692 MangaUpdates readers",
+     "note": "8.7/10 from 693 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/dy4zbga/komatta-toki-ni-wa-hoshi-ni-kike"
     }
    },
@@ -2310,7 +2310,7 @@
     "mangaupdates": {
      "strength": 0.82,
      "rank": 24,
-     "note": "8.45/10 from 430 MangaUpdates readers",
+     "note": "8.45/10 from 431 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/utubdan/roxana"
     }
    },
