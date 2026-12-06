@@ -1,6 +1,6 @@
 {
  "schema": "yomu.community-picks/1",
- "generatedAt": "2026-12-05T13:11:54.774Z",
+ "generatedAt": "2026-12-06T13:14:51.090Z",
  "sources": {
   "anilist": {
    "ok": true,
@@ -220,6 +220,30 @@
    "total": 2.96
   },
   {
+   "title": "The Devil Butler",
+   "signals": {
+    "anilist": {
+     "strength": 0.955,
+     "rank": 3,
+     "note": "Widely read on AniList"
+    },
+    "mangaupdates": {
+     "strength": 0.8425,
+     "rank": 21,
+     "note": "7.85/10 from 319 MangaUpdates readers",
+     "link": "https://www.mangaupdates.com/series/1ooc3x6/the-devil-butler"
+    }
+   },
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx116353-DYuIigXuPwpZ.jpg",
+   "category": "manhua",
+   "year": 2019,
+   "anilistId": 116353,
+   "malId": null,
+   "score": 82,
+   "agree": 2,
+   "total": 2.876
+  },
+  {
    "title": "Chang Ge Xing",
    "signals": {
     "anilist": {
@@ -242,30 +266,6 @@
    "score": 81,
    "agree": 2,
    "total": 2.876
-  },
-  {
-   "title": "The Devil Butler",
-   "signals": {
-    "anilist": {
-     "strength": 0.955,
-     "rank": 3,
-     "note": "Widely read on AniList"
-    },
-    "mangaupdates": {
-     "strength": 0.835,
-     "rank": 22,
-     "note": "7.85/10 from 319 MangaUpdates readers",
-     "link": "https://www.mangaupdates.com/series/1ooc3x6/the-devil-butler"
-    }
-   },
-   "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx116353-DYuIigXuPwpZ.jpg",
-   "category": "manhua",
-   "year": 2019,
-   "anilistId": 116353,
-   "malId": null,
-   "score": 82,
-   "agree": 2,
-   "total": 2.864
   },
   {
    "title": "Villains Are Destined to Die",
@@ -300,8 +300,8 @@
      "note": "Widely read on AniList"
     },
     "mangaupdates": {
-     "strength": 0.8125,
-     "rank": 25,
+     "strength": 0.82,
+     "rank": 24,
      "note": "7.85/10 from 301 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/yjebcls/i-am-the-fated-villain"
     }
@@ -313,7 +313,7 @@
    "malId": null,
    "score": 77,
    "agree": 2,
-   "total": 2.708
+   "total": 2.72
   },
   {
    "title": "The Horizon",
@@ -374,7 +374,7 @@
     "mangaupdates": {
      "strength": 0.8125,
      "rank": 25,
-     "note": "8.43/10 from 859 MangaUpdates readers",
+     "note": "8.43/10 from 860 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/18xbor6/who-made-me-a-princess"
     }
    },
@@ -614,7 +614,7 @@
     "mangaupdates": {
      "strength": 0.925,
      "rank": 10,
-     "note": "8.62/10 from 374 MangaUpdates readers",
+     "note": "8.62/10 from 375 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/q4a6wba/see-you-in-my-19th-life"
     }
    },
@@ -1225,7 +1225,7 @@
     "mangaupdates": {
      "strength": 0.9475,
      "rank": 7,
-     "note": "8.68/10 from 313 MangaUpdates readers",
+     "note": "8.68/10 from 314 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/x85llom/bring-the-love"
     }
    },
@@ -1311,6 +1311,24 @@
    "total": 0.94
   },
   {
+   "title": "Nan Hao Shang Feng",
+   "signals": {
+    "anilist": {
+     "strength": 0.94,
+     "rank": 4,
+     "note": "Widely read on AniList"
+    }
+   },
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx117324-97mHyfJGwpBq.jpg",
+   "category": "manhua",
+   "year": 2019,
+   "anilistId": 117324,
+   "malId": 138533,
+   "score": 84,
+   "agree": 1,
+   "total": 0.94
+  },
+  {
    "title": "20 Seiki Shounen",
    "signals": {
     "mangaupdates": {
@@ -1354,7 +1372,7 @@
     "mangaupdates": {
      "strength": 0.9325,
      "rank": 9,
-     "note": "8.63/10 from 257 MangaUpdates readers",
+     "note": "8.63/10 from 258 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/ohzywgh/trapped-haemuri"
     }
    },
@@ -1436,24 +1454,6 @@
    "anilistId": 128067,
    "malId": 146909,
    "score": 83,
-   "agree": 1,
-   "total": 0.925
-  },
-  {
-   "title": "Nan Hao Shang Feng",
-   "signals": {
-    "anilist": {
-     "strength": 0.925,
-     "rank": 5,
-     "note": "Rated highly by AniList readers"
-    }
-   },
-   "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx117324-97mHyfJGwpBq.jpg",
-   "category": "manhua",
-   "year": 2019,
-   "anilistId": 117324,
-   "malId": 138533,
-   "score": 84,
    "agree": 1,
    "total": 0.925
   },
@@ -1666,7 +1666,7 @@
     "mangaupdates": {
      "strength": 0.895,
      "rank": 14,
-     "note": "8.56/10 from 1,688 MangaUpdates readers",
+     "note": "8.56/10 from 1,689 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/7so3t9i/annarasumanara"
     }
    },
