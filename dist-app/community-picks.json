@@ -1,6 +1,6 @@
 {
  "schema": "yomu.community-picks/1",
- "generatedAt": "2026-12-06T13:14:51.090Z",
+ "generatedAt": "2026-12-07T15:02:17.288Z",
  "sources": {
   "anilist": {
    "ok": true,
@@ -47,7 +47,7 @@
    "year": 2024,
    "anilistId": 187189,
    "malId": 178182,
-   "score": 89,
+   "score": 88,
    "agree": 2,
    "total": 3.176
   },
@@ -182,7 +182,7 @@
     "mangaupdates": {
      "strength": 0.85,
      "rank": 20,
-     "note": "8.47/10 from 2,328 MangaUpdates readers",
+     "note": "8.47/10 from 2,329 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/6z1uqw7/solo-leveling"
     }
    },
@@ -412,6 +412,30 @@
    "total": 2.324
   },
   {
+   "title": "Absolute Regression",
+   "signals": {
+    "anilist": {
+     "strength": 0.565,
+     "rank": 29,
+     "note": "Rated highly by AniList readers"
+    },
+    "mangaupdates": {
+     "strength": 0.8575,
+     "rank": 19,
+     "note": "8.48/10 from 287 MangaUpdates readers",
+     "link": "https://www.mangaupdates.com/series/xutrph6/absolute-regression"
+    }
+   },
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx180891-ZBbyOWSYI41R.jpg",
+   "category": "manhwa",
+   "year": 2024,
+   "anilistId": 180891,
+   "malId": 172750,
+   "score": 83,
+   "agree": 2,
+   "total": 2.276
+  },
+  {
    "title": "Myst, Might, Mayhem",
    "signals": {
     "anilist": {
@@ -446,7 +470,7 @@
     "mangaupdates": {
      "strength": 0.4825,
      "rank": 69,
-     "note": "7.38/10 from 283 MangaUpdates readers",
+     "note": "7.38/10 from 284 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/8xr9kqx/martial-peak"
     }
    },
@@ -458,30 +482,6 @@
    "score": 73,
    "agree": 2,
    "total": 2.228
-  },
-  {
-   "title": "Absolute Regression",
-   "signals": {
-    "anilist": {
-     "strength": 0.52,
-     "rank": 32,
-     "note": "Rated highly by AniList readers"
-    },
-    "mangaupdates": {
-     "strength": 0.8575,
-     "rank": 19,
-     "note": "8.48/10 from 287 MangaUpdates readers",
-     "link": "https://www.mangaupdates.com/series/xutrph6/absolute-regression"
-    }
-   },
-   "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx180891-ZBbyOWSYI41R.jpg",
-   "category": "manhwa",
-   "year": 2024,
-   "anilistId": 180891,
-   "malId": 172750,
-   "score": 82,
-   "agree": 2,
-   "total": 2.204
   },
   {
    "title": "Noblesse",
@@ -588,8 +588,8 @@
      "note": "Rated highly by AniList readers"
     },
     "mangaupdates": {
-     "strength": 0.745,
-     "rank": 34,
+     "strength": 0.7375,
+     "rank": 35,
      "note": "8.37/10 from 485 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/rez09u5/i-shall-master-this-family"
     }
@@ -601,7 +601,7 @@
    "malId": 147692,
    "score": 82,
    "agree": 2,
-   "total": 1.952
+   "total": 1.94
   },
   {
    "title": "See You in My 19th Life",
@@ -660,8 +660,8 @@
      "note": "Rated highly by AniList readers"
     },
     "mangaupdates": {
-     "strength": 0.535,
-     "rank": 62,
+     "strength": 0.5275,
+     "rank": 63,
      "note": "8.22/10 from 317 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/cnro3u3/the-stellar-swordmaster"
     }
@@ -673,7 +673,7 @@
    "malId": 163116,
    "score": 83,
    "agree": 2,
-   "total": 1.808
+   "total": 1.796
   },
   {
    "title": "Kono Oto Tomare!",
@@ -732,8 +732,8 @@
      "note": "Widely read on AniList"
     },
     "mangaupdates": {
-     "strength": 0.7075,
-     "rank": 39,
+     "strength": 0.7,
+     "rank": 40,
      "note": "8.33/10 from 848 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/d5ohj6w/the-reason-why-raeliana-ended-up-at-the-duke-s-mansion"
     }
@@ -745,19 +745,19 @@
    "malId": 118646,
    "score": 81,
    "agree": 2,
-   "total": 1.628
+   "total": 1.616
   },
   {
    "title": "How to Win My Husband Over",
    "signals": {
     "anilist": {
-     "strength": 0.34,
-     "rank": 44,
+     "strength": 0.325,
+     "rank": 45,
      "note": "Rated highly by AniList readers"
     },
     "mangaupdates": {
-     "strength": 0.5575,
-     "rank": 59,
+     "strength": 0.55,
+     "rank": 60,
      "note": "8.23/10 from 344 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/bb8sp8m/how-to-win-my-husband-over"
     }
@@ -769,14 +769,14 @@
    "malId": 148234,
    "score": 82,
    "agree": 2,
-   "total": 1.436
+   "total": 1.4
   },
   {
    "title": "The Extra’s Academy Survival Guide",
    "signals": {
     "anilist": {
-     "strength": 0.4,
-     "rank": 40,
+     "strength": 0.385,
+     "rank": 41,
      "note": "Rated highly by AniList readers"
     },
     "mangaupdates": {
@@ -793,7 +793,7 @@
    "malId": 166865,
    "score": 82,
    "agree": 2,
-   "total": 1.256
+   "total": 1.232
   },
   {
    "title": "Berserk",
@@ -1057,7 +1057,7 @@
     "mangaupdates": {
      "strength": 0.97,
      "rank": 4,
-     "note": "8.77/10 from 2,167 MangaUpdates readers",
+     "note": "8.77/10 from 2,168 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/auem2hr/yotsuba-to"
     }
    },
@@ -1463,7 +1463,7 @@
     "mangaupdates": {
      "strength": 0.925,
      "rank": 10,
-     "note": "8.74/10 from 1,153 MangaUpdates readers",
+     "note": "8.74/10 from 1,154 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/tkck7k7/saezuru-tori-wa-habatakanai"
     }
    },
@@ -2143,7 +2143,7 @@
     "mangaupdates": {
      "strength": 0.835,
      "rank": 22,
-     "note": "8.69/10 from 340 MangaUpdates readers",
+     "note": "8.69/10 from 341 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/vs5ce1n/kimi-no-yoru-ni-fureru"
     }
    },
