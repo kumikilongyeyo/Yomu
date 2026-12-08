@@ -1,6 +1,6 @@
 {
  "schema": "yomu.community-picks/1",
- "generatedAt": "2026-12-07T15:02:17.288Z",
+ "generatedAt": "2026-12-08T15:24:06.851Z",
  "sources": {
   "anilist": {
    "ok": true,
@@ -110,7 +110,7 @@
     "mangaupdates": {
      "strength": 0.985,
      "rank": 2,
-     "note": "8.65/10 from 472 MangaUpdates readers",
+     "note": "8.65/10 from 473 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/85fhu9e/here-u-are"
     }
    },
@@ -182,7 +182,7 @@
     "mangaupdates": {
      "strength": 0.85,
      "rank": 20,
-     "note": "8.47/10 from 2,329 MangaUpdates readers",
+     "note": "8.47/10 from 2,330 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/6z1uqw7/solo-leveling"
     }
    },
@@ -374,7 +374,7 @@
     "mangaupdates": {
      "strength": 0.8125,
      "rank": 25,
-     "note": "8.43/10 from 860 MangaUpdates readers",
+     "note": "8.43/10 from 861 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/18xbor6/who-made-me-a-princess"
     }
    },
@@ -415,8 +415,8 @@
    "title": "Absolute Regression",
    "signals": {
     "anilist": {
-     "strength": 0.565,
-     "rank": 29,
+     "strength": 0.55,
+     "rank": 30,
      "note": "Rated highly by AniList readers"
     },
     "mangaupdates": {
@@ -433,7 +433,7 @@
    "malId": 172750,
    "score": 83,
    "agree": 2,
-   "total": 2.276
+   "total": 2.252
   },
   {
    "title": "Myst, Might, Mayhem",
@@ -542,7 +542,7 @@
     "mangaupdates": {
      "strength": 0.5425,
      "rank": 61,
-     "note": "8.57/10 from 2,071 MangaUpdates readers",
+     "note": "8.57/10 from 2,072 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/uu6yf6n/horimiya"
     }
    },
@@ -660,8 +660,8 @@
      "note": "Rated highly by AniList readers"
     },
     "mangaupdates": {
-     "strength": 0.5275,
-     "rank": 63,
+     "strength": 0.535,
+     "rank": 62,
      "note": "8.22/10 from 317 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/cnro3u3/the-stellar-swordmaster"
     }
@@ -673,7 +673,7 @@
    "malId": 163116,
    "score": 83,
    "agree": 2,
-   "total": 1.796
+   "total": 1.808
   },
   {
    "title": "Kono Oto Tomare!",
@@ -751,13 +751,13 @@
    "title": "How to Win My Husband Over",
    "signals": {
     "anilist": {
-     "strength": 0.325,
-     "rank": 45,
+     "strength": 0.31,
+     "rank": 46,
      "note": "Rated highly by AniList readers"
     },
     "mangaupdates": {
-     "strength": 0.55,
-     "rank": 60,
+     "strength": 0.5575,
+     "rank": 59,
      "note": "8.23/10 from 344 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/bb8sp8m/how-to-win-my-husband-over"
     }
@@ -769,7 +769,7 @@
    "malId": 148234,
    "score": 82,
    "agree": 2,
-   "total": 1.4
+   "total": 1.388
   },
   {
    "title": "The Extra’s Academy Survival Guide",
@@ -777,7 +777,7 @@
     "anilist": {
      "strength": 0.385,
      "rank": 41,
-     "note": "Rated highly by AniList readers"
+     "note": "Widely read on AniList"
     },
     "mangaupdates": {
      "strength": 0.385,
@@ -1076,7 +1076,7 @@
     "mangaupdates": {
      "strength": 0.97,
      "rank": 4,
-     "note": "8.75/10 from 293 MangaUpdates readers",
+     "note": "8.75/10 from 294 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/i96b052/taming-the-tiger"
     }
    },
@@ -1905,7 +1905,7 @@
     "mangaupdates": {
      "strength": 0.865,
      "rank": 18,
-     "note": "8.49/10 from 310 MangaUpdates readers",
+     "note": "8.49/10 from 311 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/8bsumye/you-get-me-going"
     }
    },
@@ -2120,7 +2120,7 @@
    "total": 0.835
   },
   {
-   "title": "The Ravages of Time",
+   "title": "Honkai Impact 3rd: Second Eruption",
    "signals": {
     "anilist": {
      "strength": 0.835,
@@ -2128,11 +2128,11 @@
      "note": "Rated highly by AniList readers"
     }
    },
-   "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx31320-34hlJNSVlvbb.jpg",
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx170179-tltfzxbaXADk.jpg",
    "category": "manhua",
-   "year": 2001,
-   "anilistId": 31320,
-   "malId": 1320,
+   "year": 2019,
+   "anilistId": 170179,
+   "malId": null,
    "score": 81,
    "agree": 1,
    "total": 0.835
@@ -2250,7 +2250,7 @@
    "total": 0.82
   },
   {
-   "title": "Honkai Impact 3rd: Second Eruption",
+   "title": "The Ravages of Time",
    "signals": {
     "anilist": {
      "strength": 0.82,
@@ -2258,11 +2258,11 @@
      "note": "Rated highly by AniList readers"
     }
    },
-   "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx170179-tltfzxbaXADk.jpg",
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx31320-34hlJNSVlvbb.jpg",
    "category": "manhua",
-   "year": 2019,
-   "anilistId": 170179,
-   "malId": null,
+   "year": 2001,
+   "anilistId": 31320,
+   "malId": 1320,
    "score": 81,
    "agree": 1,
    "total": 0.82
