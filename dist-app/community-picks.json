@@ -1,6 +1,6 @@
 {
  "schema": "yomu.community-picks/1",
- "generatedAt": "2026-12-08T15:24:06.851Z",
+ "generatedAt": "2026-12-09T17:48:59.722Z",
  "sources": {
   "anilist": {
    "ok": true,
@@ -374,7 +374,7 @@
     "mangaupdates": {
      "strength": 0.8125,
      "rank": 25,
-     "note": "8.43/10 from 861 MangaUpdates readers",
+     "note": "8.43/10 from 862 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/18xbor6/who-made-me-a-princess"
     }
    },
@@ -470,7 +470,7 @@
     "mangaupdates": {
      "strength": 0.4825,
      "rank": 69,
-     "note": "7.38/10 from 284 MangaUpdates readers",
+     "note": "7.38/10 from 285 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/8xr9kqx/martial-peak"
     }
    },
@@ -751,8 +751,8 @@
    "title": "How to Win My Husband Over",
    "signals": {
     "anilist": {
-     "strength": 0.31,
-     "rank": 46,
+     "strength": 0.34,
+     "rank": 44,
      "note": "Rated highly by AniList readers"
     },
     "mangaupdates": {
@@ -769,7 +769,7 @@
    "malId": 148234,
    "score": 82,
    "agree": 2,
-   "total": 1.388
+   "total": 1.436
   },
   {
    "title": "The Extra’s Academy Survival Guide",
@@ -782,7 +782,7 @@
     "mangaupdates": {
      "strength": 0.385,
      "rank": 82,
-     "note": "8.16/10 from 402 MangaUpdates readers",
+     "note": "8.16/10 from 403 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/iy9ya7q/the-extra-s-academy-survival-guide"
     }
    },
@@ -1353,7 +1353,7 @@
     "mangaupdates": {
      "strength": 0.9325,
      "rank": 9,
-     "note": "8.74/10 from 1,272 MangaUpdates readers",
+     "note": "8.74/10 from 1,273 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/hefidju/akatsuki-no-yona"
     }
    },
@@ -2143,7 +2143,7 @@
     "mangaupdates": {
      "strength": 0.835,
      "rank": 22,
-     "note": "8.69/10 from 341 MangaUpdates readers",
+     "note": "8.69/10 from 342 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/vs5ce1n/kimi-no-yoru-ni-fureru"
     }
    },
