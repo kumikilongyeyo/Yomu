@@ -1,6 +1,6 @@
 {
  "schema": "yomu.community-picks/1",
- "generatedAt": "2026-12-09T17:48:59.722Z",
+ "generatedAt": "2026-12-10T19:30:14.926Z",
  "sources": {
   "anilist": {
    "ok": true,
@@ -10,7 +10,7 @@
   },
   "mangaupdates": {
    "ok": true,
-   "rows": 161,
+   "rows": 162,
    "label": "MangaUpdates",
    "about": "Reader ratings, weighted by vote count"
   },
@@ -23,7 +23,7 @@
   }
  },
  "counts": {
-  "works": 373,
+  "works": 374,
   "picks": 120
  },
  "picks": [
@@ -278,7 +278,7 @@
     "mangaupdates": {
      "strength": 0.9625,
      "rank": 5,
-     "note": "8.71/10 from 828 MangaUpdates readers",
+     "note": "8.71/10 from 829 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/1vhzf5i/villains-are-destined-to-die"
     }
    },
@@ -412,35 +412,11 @@
    "total": 2.324
   },
   {
-   "title": "Absolute Regression",
-   "signals": {
-    "anilist": {
-     "strength": 0.55,
-     "rank": 30,
-     "note": "Rated highly by AniList readers"
-    },
-    "mangaupdates": {
-     "strength": 0.8575,
-     "rank": 19,
-     "note": "8.48/10 from 287 MangaUpdates readers",
-     "link": "https://www.mangaupdates.com/series/xutrph6/absolute-regression"
-    }
-   },
-   "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx180891-ZBbyOWSYI41R.jpg",
-   "category": "manhwa",
-   "year": 2024,
-   "anilistId": 180891,
-   "malId": 172750,
-   "score": 83,
-   "agree": 2,
-   "total": 2.252
-  },
-  {
    "title": "Myst, Might, Mayhem",
    "signals": {
     "anilist": {
-     "strength": 0.715,
-     "rank": 19,
+     "strength": 0.73,
+     "rank": 18,
      "note": "Rated highly by AniList readers"
     },
     "mangaupdates": {
@@ -455,9 +431,33 @@
    "year": 2024,
    "anilistId": 175946,
    "malId": 168980,
+   "score": 84,
+   "agree": 2,
+   "total": 2.252
+  },
+  {
+   "title": "Absolute Regression",
+   "signals": {
+    "anilist": {
+     "strength": 0.55,
+     "rank": 30,
+     "note": "Rated highly by AniList readers"
+    },
+    "mangaupdates": {
+     "strength": 0.8575,
+     "rank": 19,
+     "note": "8.48/10 from 288 MangaUpdates readers",
+     "link": "https://www.mangaupdates.com/series/xutrph6/absolute-regression"
+    }
+   },
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx180891-ZBbyOWSYI41R.jpg",
+   "category": "manhwa",
+   "year": 2024,
+   "anilistId": 180891,
+   "malId": 172750,
    "score": 83,
    "agree": 2,
-   "total": 2.228
+   "total": 2.252
   },
   {
    "title": "Martial Peak",
@@ -652,30 +652,6 @@
    "total": 1.808
   },
   {
-   "title": "The Stellar Swordmaster",
-   "signals": {
-    "anilist": {
-     "strength": 0.595,
-     "rank": 27,
-     "note": "Rated highly by AniList readers"
-    },
-    "mangaupdates": {
-     "strength": 0.535,
-     "rank": 62,
-     "note": "8.22/10 from 317 MangaUpdates readers",
-     "link": "https://www.mangaupdates.com/series/cnro3u3/the-stellar-swordmaster"
-    }
-   },
-   "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx170400-yMIuOIboWuoO.jpg",
-   "category": "manhwa",
-   "year": 2023,
-   "anilistId": 170400,
-   "malId": 163116,
-   "score": 83,
-   "agree": 2,
-   "total": 1.808
-  },
-  {
    "title": "Kono Oto Tomare!",
    "signals": {
     "anilist": {
@@ -696,6 +672,30 @@
    "anilistId": 75143,
    "malId": 45143,
    "score": 88,
+   "agree": 2,
+   "total": 1.784
+  },
+  {
+   "title": "The Stellar Swordmaster",
+   "signals": {
+    "anilist": {
+     "strength": 0.58,
+     "rank": 28,
+     "note": "Rated highly by AniList readers"
+    },
+    "mangaupdates": {
+     "strength": 0.535,
+     "rank": 62,
+     "note": "8.22/10 from 317 MangaUpdates readers",
+     "link": "https://www.mangaupdates.com/series/cnro3u3/the-stellar-swordmaster"
+    }
+   },
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx170400-yMIuOIboWuoO.jpg",
+   "category": "manhwa",
+   "year": 2023,
+   "anilistId": 170400,
+   "malId": 163116,
+   "score": 83,
    "agree": 2,
    "total": 1.784
   },
@@ -775,9 +775,9 @@
    "title": "The Extra’s Academy Survival Guide",
    "signals": {
     "anilist": {
-     "strength": 0.385,
-     "rank": 41,
-     "note": "Widely read on AniList"
+     "strength": 0.4,
+     "rank": 40,
+     "note": "Rated highly by AniList readers"
     },
     "mangaupdates": {
      "strength": 0.385,
@@ -793,7 +793,7 @@
    "malId": 166865,
    "score": 82,
    "agree": 2,
-   "total": 1.232
+   "total": 1.256
   },
   {
    "title": "Berserk",
@@ -997,6 +997,25 @@
    "total": 0.985
   },
   {
+   "title": "Our Sunny Days",
+   "signals": {
+    "mangaupdates": {
+     "strength": 0.985,
+     "rank": 2,
+     "note": "8.98/10 from 250 MangaUpdates readers",
+     "link": "https://www.mangaupdates.com/series/opv06vm/our-sunny-days"
+    }
+   },
+   "cover": "",
+   "category": "manhwa",
+   "year": 2023,
+   "anilistId": null,
+   "malId": null,
+   "score": null,
+   "agree": 1,
+   "total": 0.985
+  },
+  {
    "title": "Hagane no Renkinjutsushi",
    "signals": {
     "mangaupdates": {
@@ -1057,7 +1076,7 @@
     "mangaupdates": {
      "strength": 0.97,
      "rank": 4,
-     "note": "8.77/10 from 2,168 MangaUpdates readers",
+     "note": "8.77/10 from 2,169 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/auem2hr/yotsuba-to"
     }
    },
@@ -1076,7 +1095,7 @@
     "mangaupdates": {
      "strength": 0.97,
      "rank": 4,
-     "note": "8.75/10 from 294 MangaUpdates readers",
+     "note": "8.75/10 from 295 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/i96b052/taming-the-tiger"
     }
    },
@@ -1168,7 +1187,7 @@
     "mangaupdates": {
      "strength": 0.955,
      "rank": 6,
-     "note": "8.77/10 from 2,564 MangaUpdates readers",
+     "note": "8.77/10 from 2,565 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/spwkkqi/angel-densetsu"
     }
    },
@@ -1937,7 +1956,7 @@
    "total": 0.85
   },
   {
-   "title": "Return of the Blossoming Blade",
+   "title": "Wind Breaker",
    "signals": {
     "anilist": {
      "strength": 0.85,
@@ -1945,12 +1964,12 @@
      "note": "Rated highly by AniList readers"
     }
    },
-   "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx132144-i5B4VnG9sRgh.png",
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx86099-lgjjEP3wqzB8.jpg",
    "category": "manhwa",
-   "year": 2021,
-   "anilistId": 132144,
-   "malId": 146878,
-   "score": 85,
+   "year": 2013,
+   "anilistId": 86099,
+   "malId": 103237,
+   "score": 84,
    "agree": 1,
    "total": 0.85
   },
@@ -2084,7 +2103,7 @@
    "total": 0.835
   },
   {
-   "title": "Wind Breaker",
+   "title": "Return of the Blossoming Blade",
    "signals": {
     "anilist": {
      "strength": 0.835,
@@ -2092,11 +2111,11 @@
      "note": "Rated highly by AniList readers"
     }
    },
-   "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx86099-lgjjEP3wqzB8.jpg",
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx132144-i5B4VnG9sRgh.png",
    "category": "manhwa",
-   "year": 2013,
-   "anilistId": 86099,
-   "malId": 103237,
+   "year": 2021,
+   "anilistId": 132144,
+   "malId": 146878,
    "score": 84,
    "agree": 1,
    "total": 0.835
@@ -2393,24 +2412,6 @@
    "anilistId": 212562,
    "malId": 193929,
    "score": 84,
-   "agree": 1,
-   "total": 0.805
-  },
-  {
-   "title": "Release that Witch",
-   "signals": {
-    "anilist": {
-     "strength": 0.805,
-     "rank": 13,
-     "note": "Widely read on AniList"
-    }
-   },
-   "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/b108152-QG8LtVNX5ox2.png",
-   "category": "manhua",
-   "year": 2017,
-   "anilistId": 108152,
-   "malId": 136488,
-   "score": 72,
    "agree": 1,
    "total": 0.805
   }
