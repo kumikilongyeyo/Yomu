@@ -1,6 +1,6 @@
 {
  "schema": "yomu.community-picks/1",
- "generatedAt": "2026-12-10T19:30:14.926Z",
+ "generatedAt": "2026-12-11T20:42:33.456Z",
  "sources": {
   "anilist": {
    "ok": true,
@@ -38,7 +38,7 @@
     "mangaupdates": {
      "strength": 1,
      "rank": 0,
-     "note": "9.07/10 from 346 MangaUpdates readers",
+     "note": "9.16/10 from 347 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/5rxs1es/on-the-way-to-meet-mom"
     }
    },
@@ -182,7 +182,7 @@
     "mangaupdates": {
      "strength": 0.85,
      "rank": 20,
-     "note": "8.47/10 from 2,330 MangaUpdates readers",
+     "note": "8.47/10 from 2,332 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/6z1uqw7/solo-leveling"
     }
    },
@@ -484,30 +484,6 @@
    "total": 2.228
   },
   {
-   "title": "Noblesse",
-   "signals": {
-    "anilist": {
-     "strength": 0.43,
-     "rank": 38,
-     "note": "Widely read on AniList"
-    },
-    "mangaupdates": {
-     "strength": 0.91,
-     "rank": 12,
-     "note": "8.57/10 from 2,377 MangaUpdates readers",
-     "link": "https://www.mangaupdates.com/series/snvji36/noblesse"
-    }
-   },
-   "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx59983-cfSjrRxuAlAD.png",
-   "category": "manhwa",
-   "year": 2007,
-   "anilistId": 59983,
-   "malId": 29983,
-   "score": 76,
-   "agree": 2,
-   "total": 2.144
-  },
-  {
    "title": "Teenage Mercenary",
    "signals": {
     "anilist": {
@@ -530,6 +506,30 @@
    "score": 79,
    "agree": 2,
    "total": 2.132
+  },
+  {
+   "title": "Noblesse",
+   "signals": {
+    "anilist": {
+     "strength": 0.415,
+     "rank": 39,
+     "note": "Widely read on AniList"
+    },
+    "mangaupdates": {
+     "strength": 0.91,
+     "rank": 12,
+     "note": "8.57/10 from 2,378 MangaUpdates readers",
+     "link": "https://www.mangaupdates.com/series/snvji36/noblesse"
+    }
+   },
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx59983-cfSjrRxuAlAD.png",
+   "category": "manhwa",
+   "year": 2007,
+   "anilistId": 59983,
+   "malId": 29983,
+   "score": 76,
+   "agree": 2,
+   "total": 2.12
   },
   {
    "title": "Horimiya",
@@ -758,7 +758,7 @@
     "mangaupdates": {
      "strength": 0.5575,
      "rank": 59,
-     "note": "8.23/10 from 344 MangaUpdates readers",
+     "note": "8.23/10 from 345 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/bb8sp8m/how-to-win-my-husband-over"
     }
    },
@@ -782,7 +782,7 @@
     "mangaupdates": {
      "strength": 0.385,
      "rank": 82,
-     "note": "8.16/10 from 403 MangaUpdates readers",
+     "note": "8.16/10 from 404 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/iy9ya7q/the-extra-s-academy-survival-guide"
     }
    },
@@ -1076,7 +1076,7 @@
     "mangaupdates": {
      "strength": 0.97,
      "rank": 4,
-     "note": "8.77/10 from 2,169 MangaUpdates readers",
+     "note": "8.77/10 from 2,170 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/auem2hr/yotsuba-to"
     }
    },
@@ -1095,7 +1095,7 @@
     "mangaupdates": {
      "strength": 0.97,
      "rank": 4,
-     "note": "8.75/10 from 295 MangaUpdates readers",
+     "note": "8.76/10 from 296 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/i96b052/taming-the-tiger"
     }
    },
@@ -1206,7 +1206,7 @@
     "mangaupdates": {
      "strength": 0.955,
      "rank": 6,
-     "note": "8.71/10 from 381 MangaUpdates readers",
+     "note": "8.71/10 from 382 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/8b7t1sj/smyrna-capri"
     }
    },
@@ -1391,7 +1391,7 @@
     "mangaupdates": {
      "strength": 0.9325,
      "rank": 9,
-     "note": "8.63/10 from 258 MangaUpdates readers",
+     "note": "8.63/10 from 259 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/ohzywgh/trapped-haemuri"
     }
    },
@@ -1612,7 +1612,7 @@
     "mangaupdates": {
      "strength": 0.9025,
      "rank": 13,
-     "note": "8.57/10 from 291 MangaUpdates readers",
+     "note": "8.57/10 from 292 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/ss6fu0x/legroom"
     }
    },
@@ -1956,7 +1956,7 @@
    "total": 0.85
   },
   {
-   "title": "Wind Breaker",
+   "title": "Return of the Blossoming Blade",
    "signals": {
     "anilist": {
      "strength": 0.85,
@@ -1964,12 +1964,12 @@
      "note": "Rated highly by AniList readers"
     }
    },
-   "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx86099-lgjjEP3wqzB8.jpg",
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx132144-i5B4VnG9sRgh.png",
    "category": "manhwa",
-   "year": 2013,
-   "anilistId": 86099,
-   "malId": 103237,
-   "score": 84,
+   "year": 2021,
+   "anilistId": 132144,
+   "malId": 146878,
+   "score": 85,
    "agree": 1,
    "total": 0.85
   },
@@ -2103,7 +2103,7 @@
    "total": 0.835
   },
   {
-   "title": "Return of the Blossoming Blade",
+   "title": "Wind Breaker",
    "signals": {
     "anilist": {
      "strength": 0.835,
@@ -2111,11 +2111,11 @@
      "note": "Rated highly by AniList readers"
     }
    },
-   "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx132144-i5B4VnG9sRgh.png",
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx86099-lgjjEP3wqzB8.jpg",
    "category": "manhwa",
-   "year": 2021,
-   "anilistId": 132144,
-   "malId": 146878,
+   "year": 2013,
+   "anilistId": 86099,
+   "malId": 103237,
    "score": 84,
    "agree": 1,
    "total": 0.835
@@ -2162,7 +2162,7 @@
     "mangaupdates": {
      "strength": 0.835,
      "rank": 22,
-     "note": "8.69/10 from 342 MangaUpdates readers",
+     "note": "8.69/10 from 343 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/vs5ce1n/kimi-no-yoru-ni-fureru"
     }
    },
