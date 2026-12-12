@@ -1,6 +1,6 @@
 {
  "schema": "yomu.community-picks/1",
- "generatedAt": "2026-12-11T20:42:33.456Z",
+ "generatedAt": "2026-12-12T19:29:12.562Z",
  "sources": {
   "anilist": {
    "ok": true,
@@ -158,7 +158,7 @@
     "mangaupdates": {
      "strength": 0.94,
      "rank": 8,
-     "note": "8.64/10 from 429 MangaUpdates readers",
+     "note": "8.64/10 from 431 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/gcls85m/the-knight-only-lives-today"
     }
    },
@@ -278,7 +278,7 @@
     "mangaupdates": {
      "strength": 0.9625,
      "rank": 5,
-     "note": "8.71/10 from 829 MangaUpdates readers",
+     "note": "8.71/10 from 831 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/1vhzf5i/villains-are-destined-to-die"
     }
    },
@@ -439,8 +439,8 @@
    "title": "Absolute Regression",
    "signals": {
     "anilist": {
-     "strength": 0.55,
-     "rank": 30,
+     "strength": 0.535,
+     "rank": 31,
      "note": "Rated highly by AniList readers"
     },
     "mangaupdates": {
@@ -457,7 +457,7 @@
    "malId": 172750,
    "score": 83,
    "agree": 2,
-   "total": 2.252
+   "total": 2.228
   },
   {
    "title": "Martial Peak",
@@ -910,7 +910,7 @@
     "mangaupdates": {
      "strength": 0.9925,
      "rank": 1,
-     "note": "9.02/10 from 286 MangaUpdates readers",
+     "note": "9.02/10 from 287 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/pa8eq28/reunion-2coin"
     }
    },
@@ -1095,7 +1095,7 @@
     "mangaupdates": {
      "strength": 0.97,
      "rank": 4,
-     "note": "8.76/10 from 296 MangaUpdates readers",
+     "note": "8.76/10 from 297 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/i96b052/taming-the-tiger"
     }
    },
@@ -1924,7 +1924,7 @@
     "mangaupdates": {
      "strength": 0.865,
      "rank": 18,
-     "note": "8.49/10 from 311 MangaUpdates readers",
+     "note": "8.49/10 from 312 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/8bsumye/you-get-me-going"
     }
    },
