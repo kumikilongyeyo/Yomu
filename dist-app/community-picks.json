@@ -1,6 +1,6 @@
 {
  "schema": "yomu.community-picks/1",
- "generatedAt": "2026-12-12T19:29:12.562Z",
+ "generatedAt": "2026-12-13T18:59:43.292Z",
  "sources": {
   "anilist": {
    "ok": true,
@@ -86,7 +86,7 @@
     "mangaupdates": {
      "strength": 0.9775,
      "rank": 3,
-     "note": "8.82/10 from 965 MangaUpdates readers",
+     "note": "8.82/10 from 964 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/n50wl4o/omniscient-reader"
     }
    },
@@ -158,7 +158,7 @@
     "mangaupdates": {
      "strength": 0.94,
      "rank": 8,
-     "note": "8.64/10 from 431 MangaUpdates readers",
+     "note": "8.64/10 from 432 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/gcls85m/the-knight-only-lives-today"
     }
    },
@@ -182,7 +182,7 @@
     "mangaupdates": {
      "strength": 0.85,
      "rank": 20,
-     "note": "8.47/10 from 2,332 MangaUpdates readers",
+     "note": "8.47/10 from 2,333 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/6z1uqw7/solo-leveling"
     }
    },
@@ -590,7 +590,7 @@
     "mangaupdates": {
      "strength": 0.7375,
      "rank": 35,
-     "note": "8.37/10 from 485 MangaUpdates readers",
+     "note": "8.37/10 from 486 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/rez09u5/i-shall-master-this-family"
     }
    },
@@ -727,14 +727,14 @@
    "title": "The Reason Why Raeliana Ended Up at the Duke's Mansion",
    "signals": {
     "anilist": {
-     "strength": 0.31,
-     "rank": 46,
+     "strength": 0.295,
+     "rank": 47,
      "note": "Widely read on AniList"
     },
     "mangaupdates": {
      "strength": 0.7,
      "rank": 40,
-     "note": "8.33/10 from 848 MangaUpdates readers",
+     "note": "8.33/10 from 849 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/d5ohj6w/the-reason-why-raeliana-ended-up-at-the-duke-s-mansion"
     }
    },
@@ -745,7 +745,7 @@
    "malId": 118646,
    "score": 81,
    "agree": 2,
-   "total": 1.616
+   "total": 1.592
   },
   {
    "title": "How to Win My Husband Over",
@@ -1244,7 +1244,7 @@
     "mangaupdates": {
      "strength": 0.9475,
      "rank": 7,
-     "note": "8.68/10 from 314 MangaUpdates readers",
+     "note": "8.68/10 from 315 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/x85llom/bring-the-love"
     }
    },
@@ -1353,7 +1353,7 @@
     "mangaupdates": {
      "strength": 0.94,
      "rank": 8,
-     "note": "8.76/10 from 1,862 MangaUpdates readers",
+     "note": "8.76/10 from 1,863 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/ktr1ti2/20-seiki-shounen"
     }
    },
@@ -2162,7 +2162,7 @@
     "mangaupdates": {
      "strength": 0.835,
      "rank": 22,
-     "note": "8.69/10 from 343 MangaUpdates readers",
+     "note": "8.69/10 from 344 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/vs5ce1n/kimi-no-yoru-ni-fureru"
     }
    },
@@ -2310,7 +2310,7 @@
     "mangaupdates": {
      "strength": 0.82,
      "rank": 24,
-     "note": "8.68/10 from 593 MangaUpdates readers",
+     "note": "8.68/10 from 594 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/wmjgub7/yagate-kimi-ni-naru"
     }
    },
@@ -2348,7 +2348,7 @@
     "mangaupdates": {
      "strength": 0.8125,
      "rank": 25,
-     "note": "8.68/10 from 598 MangaUpdates readers",
+     "note": "8.68/10 from 599 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/yobj9va/aria"
     }
    },
