@@ -1,6 +1,6 @@
 {
  "schema": "yomu.community-picks/1",
- "generatedAt": "2026-12-13T18:59:43.292Z",
+ "generatedAt": "2026-12-14T20:41:16.435Z",
  "sources": {
   "anilist": {
    "ok": true,
@@ -38,7 +38,7 @@
     "mangaupdates": {
      "strength": 1,
      "rank": 0,
-     "note": "9.16/10 from 347 MangaUpdates readers",
+     "note": "9.07/10 from 348 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/5rxs1es/on-the-way-to-meet-mom"
     }
    },
@@ -278,7 +278,7 @@
     "mangaupdates": {
      "strength": 0.9625,
      "rank": 5,
-     "note": "8.71/10 from 831 MangaUpdates readers",
+     "note": "8.71/10 from 832 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/1vhzf5i/villains-are-destined-to-die"
     }
    },
@@ -412,6 +412,30 @@
    "total": 2.324
   },
   {
+   "title": "Absolute Regression",
+   "signals": {
+    "anilist": {
+     "strength": 0.565,
+     "rank": 29,
+     "note": "Rated highly by AniList readers"
+    },
+    "mangaupdates": {
+     "strength": 0.8575,
+     "rank": 19,
+     "note": "8.48/10 from 288 MangaUpdates readers",
+     "link": "https://www.mangaupdates.com/series/xutrph6/absolute-regression"
+    }
+   },
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx180891-ZBbyOWSYI41R.jpg",
+   "category": "manhwa",
+   "year": 2024,
+   "anilistId": 180891,
+   "malId": 172750,
+   "score": 83,
+   "agree": 2,
+   "total": 2.276
+  },
+  {
    "title": "Myst, Might, Mayhem",
    "signals": {
     "anilist": {
@@ -434,30 +458,6 @@
    "score": 84,
    "agree": 2,
    "total": 2.252
-  },
-  {
-   "title": "Absolute Regression",
-   "signals": {
-    "anilist": {
-     "strength": 0.535,
-     "rank": 31,
-     "note": "Rated highly by AniList readers"
-    },
-    "mangaupdates": {
-     "strength": 0.8575,
-     "rank": 19,
-     "note": "8.48/10 from 288 MangaUpdates readers",
-     "link": "https://www.mangaupdates.com/series/xutrph6/absolute-regression"
-    }
-   },
-   "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx180891-ZBbyOWSYI41R.jpg",
-   "category": "manhwa",
-   "year": 2024,
-   "anilistId": 180891,
-   "malId": 172750,
-   "score": 83,
-   "agree": 2,
-   "total": 2.228
   },
   {
    "title": "Martial Peak",
@@ -492,8 +492,8 @@
      "note": "Widely read on AniList"
     },
     "mangaupdates": {
-     "strength": 0.4375,
-     "rank": 75,
+     "strength": 0.445,
+     "rank": 74,
      "note": "8.18/10 from 475 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/sclnjge/teenage-mercenary"
     }
@@ -505,7 +505,7 @@
    "malId": 146966,
    "score": 79,
    "agree": 2,
-   "total": 2.132
+   "total": 2.144
   },
   {
    "title": "Noblesse",
@@ -775,13 +775,13 @@
    "title": "The Extra’s Academy Survival Guide",
    "signals": {
     "anilist": {
-     "strength": 0.4,
-     "rank": 40,
+     "strength": 0.385,
+     "rank": 41,
      "note": "Rated highly by AniList readers"
     },
     "mangaupdates": {
-     "strength": 0.385,
-     "rank": 82,
+     "strength": 0.3925,
+     "rank": 81,
      "note": "8.16/10 from 404 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/iy9ya7q/the-extra-s-academy-survival-guide"
     }
@@ -793,7 +793,7 @@
    "malId": 166865,
    "score": 82,
    "agree": 2,
-   "total": 1.256
+   "total": 1.244
   },
   {
    "title": "Berserk",
@@ -1353,7 +1353,7 @@
     "mangaupdates": {
      "strength": 0.94,
      "rank": 8,
-     "note": "8.76/10 from 1,863 MangaUpdates readers",
+     "note": "8.76/10 from 1,864 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/ktr1ti2/20-seiki-shounen"
     }
    },
@@ -1515,7 +1515,7 @@
    "total": 0.9175
   },
   {
-   "title": "Monster",
+   "title": "Koimonogatari: Love Tale",
    "signals": {
     "anilist": {
      "strength": 0.91,
@@ -1523,11 +1523,11 @@
      "note": "Rated highly by AniList readers"
     }
    },
-   "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx30001-Knby7l1jevE7.jpg",
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx143726-oM6XdI2Ghb8b.jpg",
    "category": "manga",
-   "year": 1994,
-   "anilistId": 30001,
-   "malId": 1,
+   "year": 2011,
+   "anilistId": 143726,
+   "malId": null,
    "score": 90,
    "agree": 1,
    "total": 0.91
@@ -1626,7 +1626,7 @@
    "total": 0.9025
   },
   {
-   "title": "Koimonogatari: Love Tale",
+   "title": "Monster",
    "signals": {
     "anilist": {
      "strength": 0.895,
@@ -1634,11 +1634,11 @@
      "note": "Rated highly by AniList readers"
     }
    },
-   "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx143726-oM6XdI2Ghb8b.jpg",
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx30001-Knby7l1jevE7.jpg",
    "category": "manga",
-   "year": 2011,
-   "anilistId": 143726,
-   "malId": null,
+   "year": 1994,
+   "anilistId": 30001,
+   "malId": 1,
    "score": 90,
    "agree": 1,
    "total": 0.895
@@ -2052,7 +2052,7 @@
     "mangaupdates": {
      "strength": 0.8425,
      "rank": 21,
-     "note": "8.69/10 from 636 MangaUpdates readers",
+     "note": "8.69/10 from 637 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/6y4x7mq/kusuriya-no-hitorigoto"
     }
    },
