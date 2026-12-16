@@ -1,6 +1,6 @@
 {
  "schema": "yomu.community-picks/1",
- "generatedAt": "2026-12-16T00:12:33.763Z",
+ "generatedAt": "2026-12-16T15:17:23.096Z",
  "sources": {
   "anilist": {
    "ok": true,
@@ -86,7 +86,7 @@
     "mangaupdates": {
      "strength": 0.9775,
      "rank": 3,
-     "note": "8.82/10 from 964 MangaUpdates readers",
+     "note": "8.82/10 from 965 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/n50wl4o/omniscient-reader"
     }
    },
@@ -182,7 +182,7 @@
     "mangaupdates": {
      "strength": 0.85,
      "rank": 20,
-     "note": "8.47/10 from 2,335 MangaUpdates readers",
+     "note": "8.47/10 from 2,336 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/6z1uqw7/solo-leveling"
     }
    },
@@ -374,7 +374,7 @@
     "mangaupdates": {
      "strength": 0.8125,
      "rank": 25,
-     "note": "8.43/10 from 862 MangaUpdates readers",
+     "note": "8.43/10 from 863 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/18xbor6/who-made-me-a-princess"
     }
    },
@@ -439,8 +439,8 @@
    "title": "Myst, Might, Mayhem",
    "signals": {
     "anilist": {
-     "strength": 0.715,
-     "rank": 19,
+     "strength": 0.73,
+     "rank": 18,
      "note": "Rated highly by AniList readers"
     },
     "mangaupdates": {
@@ -455,9 +455,9 @@
    "year": 2024,
    "anilistId": 175946,
    "malId": 168980,
-   "score": 83,
+   "score": 84,
    "agree": 2,
-   "total": 2.228
+   "total": 2.252
   },
   {
    "title": "Martial Peak",
@@ -590,7 +590,7 @@
     "mangaupdates": {
      "strength": 0.7375,
      "rank": 35,
-     "note": "8.37/10 from 486 MangaUpdates readers",
+     "note": "8.37/10 from 487 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/rez09u5/i-shall-master-this-family"
     }
    },
@@ -1225,7 +1225,7 @@
     "mangaupdates": {
      "strength": 0.9475,
      "rank": 7,
-     "note": "8.76/10 from 1,751 MangaUpdates readers",
+     "note": "8.76/10 from 1,752 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/9knig0a/otoyomegatari"
     }
    },
@@ -1244,7 +1244,7 @@
     "mangaupdates": {
      "strength": 0.9475,
      "rank": 7,
-     "note": "8.68/10 from 315 MangaUpdates readers",
+     "note": "8.68/10 from 316 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/x85llom/bring-the-love"
     }
    },
@@ -1593,7 +1593,7 @@
     "mangaupdates": {
      "strength": 0.9025,
      "rank": 13,
-     "note": "8.72/10 from 405 MangaUpdates readers",
+     "note": "8.72/10 from 406 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/gzp5lsi/doraemon"
     }
    },
@@ -2329,7 +2329,7 @@
     "mangaupdates": {
      "strength": 0.82,
      "rank": 24,
-     "note": "8.45/10 from 431 MangaUpdates readers",
+     "note": "8.45/10 from 432 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/utubdan/roxana"
     }
    },
