@@ -1,6 +1,6 @@
 {
  "schema": "yomu.community-picks/1",
- "generatedAt": "2026-12-14T20:41:16.435Z",
+ "generatedAt": "2026-12-16T00:12:33.763Z",
  "sources": {
   "anilist": {
    "ok": true,
@@ -182,7 +182,7 @@
     "mangaupdates": {
      "strength": 0.85,
      "rank": 20,
-     "note": "8.47/10 from 2,333 MangaUpdates readers",
+     "note": "8.47/10 from 2,335 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/6z1uqw7/solo-leveling"
     }
    },
@@ -278,7 +278,7 @@
     "mangaupdates": {
      "strength": 0.9625,
      "rank": 5,
-     "note": "8.71/10 from 832 MangaUpdates readers",
+     "note": "8.71/10 from 833 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/1vhzf5i/villains-are-destined-to-die"
     }
    },
@@ -422,7 +422,7 @@
     "mangaupdates": {
      "strength": 0.8575,
      "rank": 19,
-     "note": "8.48/10 from 288 MangaUpdates readers",
+     "note": "8.48/10 from 289 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/xutrph6/absolute-regression"
     }
    },
@@ -439,8 +439,8 @@
    "title": "Myst, Might, Mayhem",
    "signals": {
     "anilist": {
-     "strength": 0.73,
-     "rank": 18,
+     "strength": 0.715,
+     "rank": 19,
      "note": "Rated highly by AniList readers"
     },
     "mangaupdates": {
@@ -455,9 +455,9 @@
    "year": 2024,
    "anilistId": 175946,
    "malId": 168980,
-   "score": 84,
+   "score": 83,
    "agree": 2,
-   "total": 2.252
+   "total": 2.228
   },
   {
    "title": "Martial Peak",
@@ -782,7 +782,7 @@
     "mangaupdates": {
      "strength": 0.3925,
      "rank": 81,
-     "note": "8.16/10 from 404 MangaUpdates readers",
+     "note": "8.16/10 from 407 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/iy9ya7q/the-extra-s-academy-survival-guide"
     }
    },
@@ -1187,7 +1187,7 @@
     "mangaupdates": {
      "strength": 0.955,
      "rank": 6,
-     "note": "8.77/10 from 2,565 MangaUpdates readers",
+     "note": "8.77/10 from 2,567 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/spwkkqi/angel-densetsu"
     }
    },
@@ -1515,7 +1515,7 @@
    "total": 0.9175
   },
   {
-   "title": "Koimonogatari: Love Tale",
+   "title": "Monster",
    "signals": {
     "anilist": {
      "strength": 0.91,
@@ -1523,11 +1523,11 @@
      "note": "Rated highly by AniList readers"
     }
    },
-   "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx143726-oM6XdI2Ghb8b.jpg",
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx30001-Knby7l1jevE7.jpg",
    "category": "manga",
-   "year": 2011,
-   "anilistId": 143726,
-   "malId": null,
+   "year": 1994,
+   "anilistId": 30001,
+   "malId": 1,
    "score": 90,
    "agree": 1,
    "total": 0.91
@@ -1626,7 +1626,7 @@
    "total": 0.9025
   },
   {
-   "title": "Monster",
+   "title": "Koimonogatari: Love Tale",
    "signals": {
     "anilist": {
      "strength": 0.895,
@@ -1634,11 +1634,11 @@
      "note": "Rated highly by AniList readers"
     }
    },
-   "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx30001-Knby7l1jevE7.jpg",
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx143726-oM6XdI2Ghb8b.jpg",
    "category": "manga",
-   "year": 1994,
-   "anilistId": 30001,
-   "malId": 1,
+   "year": 2011,
+   "anilistId": 143726,
+   "malId": null,
    "score": 90,
    "agree": 1,
    "total": 0.895
@@ -1704,7 +1704,7 @@
     "mangaupdates": {
      "strength": 0.8875,
      "rank": 15,
-     "note": "8.71/10 from 816 MangaUpdates readers",
+     "note": "8.71/10 from 817 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/biidya3/gekkan-shoujo-nozaki-kun"
     }
    },
@@ -1924,7 +1924,7 @@
     "mangaupdates": {
      "strength": 0.865,
      "rank": 18,
-     "note": "8.49/10 from 312 MangaUpdates readers",
+     "note": "8.49/10 from 313 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/8bsumye/you-get-me-going"
     }
    },
@@ -2348,7 +2348,7 @@
     "mangaupdates": {
      "strength": 0.8125,
      "rank": 25,
-     "note": "8.68/10 from 599 MangaUpdates readers",
+     "note": "8.68/10 from 600 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/yobj9va/aria"
     }
    },
