@@ -1,6 +1,6 @@
 {
  "schema": "yomu.community-picks/1",
- "generatedAt": "2026-12-16T15:17:23.096Z",
+ "generatedAt": "2026-12-17T10:53:57.959Z",
  "sources": {
   "anilist": {
    "ok": true,
@@ -158,7 +158,7 @@
     "mangaupdates": {
      "strength": 0.94,
      "rank": 8,
-     "note": "8.64/10 from 432 MangaUpdates readers",
+     "note": "8.64/10 from 433 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/gcls85m/the-knight-only-lives-today"
     }
    },
@@ -636,8 +636,8 @@
      "note": "Widely read on AniList"
     },
     "mangaupdates": {
-     "strength": 0.7,
-     "rank": 40,
+     "strength": 0.7075,
+     "rank": 39,
      "note": "8.64/10 from 1,100 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/xfuhued/dorohedoro"
     }
@@ -649,7 +649,7 @@
    "malId": 1133,
    "score": 86,
    "agree": 2,
-   "total": 1.808
+   "total": 1.82
   },
   {
    "title": "Kono Oto Tomare!",
@@ -660,8 +660,8 @@
      "note": "Rated highly by AniList readers"
     },
     "mangaupdates": {
-     "strength": 0.625,
-     "rank": 50,
+     "strength": 0.6325,
+     "rank": 49,
      "note": "8.6/10 from 332 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/c6b40j8/kono-oto-tomare"
     }
@@ -673,7 +673,7 @@
    "malId": 45143,
    "score": 88,
    "agree": 2,
-   "total": 1.784
+   "total": 1.796
   },
   {
    "title": "The Stellar Swordmaster",
@@ -777,7 +777,7 @@
     "anilist": {
      "strength": 0.385,
      "rank": 41,
-     "note": "Rated highly by AniList readers"
+     "note": "Widely read on AniList"
     },
     "mangaupdates": {
      "strength": 0.3925,
@@ -1021,7 +1021,7 @@
     "mangaupdates": {
      "strength": 0.9775,
      "rank": 3,
-     "note": "8.78/10 from 4,358 MangaUpdates readers",
+     "note": "8.78/10 from 4,359 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/8q91xb4/hagane-no-renkinjutsushi"
     }
    },
@@ -1574,7 +1574,7 @@
     "mangaupdates": {
      "strength": 0.91,
      "rank": 12,
-     "note": "8.72/10 from 256 MangaUpdates readers",
+     "note": "8.72/10 from 257 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/do1ph4j/koimonogatari-tagura-tohru"
     }
    },
@@ -1612,7 +1612,7 @@
     "mangaupdates": {
      "strength": 0.9025,
      "rank": 13,
-     "note": "8.57/10 from 292 MangaUpdates readers",
+     "note": "8.57/10 from 293 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/ss6fu0x/legroom"
     }
    },
@@ -1685,7 +1685,7 @@
     "mangaupdates": {
      "strength": 0.895,
      "rank": 14,
-     "note": "8.56/10 from 1,689 MangaUpdates readers",
+     "note": "8.56/10 from 1,690 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/7so3t9i/annarasumanara"
     }
    },
@@ -1882,7 +1882,7 @@
    "total": 0.865
   },
   {
-   "title": "My Wife is the Demon Queen",
+   "title": "Log Into The Future",
    "signals": {
     "anilist": {
      "strength": 0.865,
@@ -1890,12 +1890,12 @@
      "note": "Widely read on AniList"
     }
    },
-   "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx107966-Onmu3ihQNKbO.jpg",
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx160980-KAM0gr3dSMvB.jpg",
    "category": "manhua",
-   "year": 2019,
-   "anilistId": 107966,
+   "year": 2023,
+   "anilistId": 160980,
    "malId": null,
-   "score": 72,
+   "score": 71,
    "agree": 1,
    "total": 0.865
   },
@@ -2010,7 +2010,7 @@
    "total": 0.85
   },
   {
-   "title": "Log Into The Future",
+   "title": "My Wife is the Demon Queen",
    "signals": {
     "anilist": {
      "strength": 0.85,
@@ -2018,12 +2018,12 @@
      "note": "Widely read on AniList"
     }
    },
-   "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx160980-KAM0gr3dSMvB.jpg",
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx107966-Onmu3ihQNKbO.jpg",
    "category": "manhua",
-   "year": 2023,
-   "anilistId": 160980,
+   "year": 2019,
+   "anilistId": 107966,
    "malId": null,
-   "score": 71,
+   "score": 72,
    "agree": 1,
    "total": 0.85
   },
@@ -2157,18 +2157,18 @@
    "total": 0.835
   },
   {
-   "title": "Kimi no Yoru ni Fureru",
+   "title": "Ghost Hunt",
    "signals": {
     "mangaupdates": {
      "strength": 0.835,
      "rank": 22,
-     "note": "8.69/10 from 344 MangaUpdates readers",
-     "link": "https://www.mangaupdates.com/series/vs5ce1n/kimi-no-yoru-ni-fureru"
+     "note": "8.68/10 from 600 MangaUpdates readers",
+     "link": "https://www.mangaupdates.com/series/hkn94rd/ghost-hunt"
     }
    },
    "cover": "",
    "category": "manga",
-   "year": 2021,
+   "year": 1998,
    "anilistId": null,
    "malId": null,
    "score": null,
@@ -2195,18 +2195,18 @@
    "total": 0.835
   },
   {
-   "title": "Ghost Hunt",
+   "title": "Yagate Kimi ni Naru",
    "signals": {
     "mangaupdates": {
      "strength": 0.8275,
      "rank": 23,
-     "note": "8.68/10 from 600 MangaUpdates readers",
-     "link": "https://www.mangaupdates.com/series/hkn94rd/ghost-hunt"
+     "note": "8.68/10 from 594 MangaUpdates readers",
+     "link": "https://www.mangaupdates.com/series/wmjgub7/yagate-kimi-ni-naru"
     }
    },
    "cover": "",
    "category": "manga",
-   "year": 1998,
+   "year": 2015,
    "anilistId": null,
    "malId": null,
    "score": null,
@@ -2305,18 +2305,18 @@
    "total": 0.82
   },
   {
-   "title": "Yagate Kimi ni Naru",
+   "title": "Aria",
    "signals": {
     "mangaupdates": {
      "strength": 0.82,
      "rank": 24,
-     "note": "8.68/10 from 594 MangaUpdates readers",
-     "link": "https://www.mangaupdates.com/series/wmjgub7/yagate-kimi-ni-naru"
+     "note": "8.68/10 from 600 MangaUpdates readers",
+     "link": "https://www.mangaupdates.com/series/yobj9va/aria"
     }
    },
    "cover": "",
    "category": "manga",
-   "year": 2015,
+   "year": 2002,
    "anilistId": null,
    "malId": null,
    "score": null,
@@ -2343,18 +2343,18 @@
    "total": 0.82
   },
   {
-   "title": "Aria",
+   "title": "Koe no Katachi",
    "signals": {
     "mangaupdates": {
      "strength": 0.8125,
      "rank": 25,
-     "note": "8.68/10 from 600 MangaUpdates readers",
-     "link": "https://www.mangaupdates.com/series/yobj9va/aria"
+     "note": "8.67/10 from 2,257 MangaUpdates readers",
+     "link": "https://www.mangaupdates.com/series/28u5ym7/koe-no-katachi"
     }
    },
    "cover": "",
    "category": "manga",
-   "year": 2002,
+   "year": 2013,
    "anilistId": null,
    "malId": null,
    "score": null,
