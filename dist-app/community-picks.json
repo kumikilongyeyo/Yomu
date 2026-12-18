@@ -1,6 +1,6 @@
 {
  "schema": "yomu.community-picks/1",
- "generatedAt": "2026-12-17T10:53:57.959Z",
+ "generatedAt": "2026-12-18T10:27:59.298Z",
  "sources": {
   "anilist": {
    "ok": true,
@@ -374,7 +374,7 @@
     "mangaupdates": {
      "strength": 0.8125,
      "rank": 25,
-     "note": "8.43/10 from 863 MangaUpdates readers",
+     "note": "8.43/10 from 864 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/18xbor6/who-made-me-a-princess"
     }
    },
@@ -415,8 +415,8 @@
    "title": "Absolute Regression",
    "signals": {
     "anilist": {
-     "strength": 0.565,
-     "rank": 29,
+     "strength": 0.58,
+     "rank": 28,
      "note": "Rated highly by AniList readers"
     },
     "mangaupdates": {
@@ -433,7 +433,7 @@
    "malId": 172750,
    "score": 83,
    "agree": 2,
-   "total": 2.276
+   "total": 2.3
   },
   {
    "title": "Myst, Might, Mayhem",
@@ -542,7 +542,7 @@
     "mangaupdates": {
      "strength": 0.5425,
      "rank": 61,
-     "note": "8.57/10 from 2,072 MangaUpdates readers",
+     "note": "8.57/10 from 2,073 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/uu6yf6n/horimiya"
     }
    },
@@ -614,7 +614,7 @@
     "mangaupdates": {
      "strength": 0.925,
      "rank": 10,
-     "note": "8.62/10 from 375 MangaUpdates readers",
+     "note": "8.62/10 from 376 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/q4a6wba/see-you-in-my-19th-life"
     }
    },
@@ -652,6 +652,30 @@
    "total": 1.82
   },
   {
+   "title": "The Stellar Swordmaster",
+   "signals": {
+    "anilist": {
+     "strength": 0.595,
+     "rank": 27,
+     "note": "Rated highly by AniList readers"
+    },
+    "mangaupdates": {
+     "strength": 0.535,
+     "rank": 62,
+     "note": "8.22/10 from 317 MangaUpdates readers",
+     "link": "https://www.mangaupdates.com/series/cnro3u3/the-stellar-swordmaster"
+    }
+   },
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx170400-yMIuOIboWuoO.jpg",
+   "category": "manhwa",
+   "year": 2023,
+   "anilistId": 170400,
+   "malId": 163116,
+   "score": 83,
+   "agree": 2,
+   "total": 1.808
+  },
+  {
    "title": "Kono Oto Tomare!",
    "signals": {
     "anilist": {
@@ -676,30 +700,6 @@
    "total": 1.796
   },
   {
-   "title": "The Stellar Swordmaster",
-   "signals": {
-    "anilist": {
-     "strength": 0.58,
-     "rank": 28,
-     "note": "Rated highly by AniList readers"
-    },
-    "mangaupdates": {
-     "strength": 0.535,
-     "rank": 62,
-     "note": "8.22/10 from 317 MangaUpdates readers",
-     "link": "https://www.mangaupdates.com/series/cnro3u3/the-stellar-swordmaster"
-    }
-   },
-   "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx170400-yMIuOIboWuoO.jpg",
-   "category": "manhwa",
-   "year": 2023,
-   "anilistId": 170400,
-   "malId": 163116,
-   "score": 83,
-   "agree": 2,
-   "total": 1.784
-  },
-  {
    "title": "Death Note",
    "signals": {
     "anilist": {
@@ -710,7 +710,7 @@
     "mangaupdates": {
      "strength": 0.5875,
      "rank": 55,
-     "note": "8.58/10 from 3,699 MangaUpdates readers",
+     "note": "8.58/10 from 3,700 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/1ljv3bs/death-note"
     }
    },
@@ -1206,7 +1206,7 @@
     "mangaupdates": {
      "strength": 0.955,
      "rank": 6,
-     "note": "8.71/10 from 382 MangaUpdates readers",
+     "note": "8.71/10 from 384 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/8b7t1sj/smyrna-capri"
     }
    },
