@@ -1,6 +1,6 @@
 {
  "schema": "yomu.community-picks/1",
- "generatedAt": "2026-12-18T10:27:59.298Z",
+ "generatedAt": "2026-12-19T09:58:07.952Z",
  "sources": {
   "anilist": {
    "ok": true,
@@ -492,8 +492,8 @@
      "note": "Widely read on AniList"
     },
     "mangaupdates": {
-     "strength": 0.445,
-     "rank": 74,
+     "strength": 0.4375,
+     "rank": 75,
      "note": "8.18/10 from 475 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/sclnjge/teenage-mercenary"
     }
@@ -505,7 +505,7 @@
    "malId": 146966,
    "score": 79,
    "agree": 2,
-   "total": 2.144
+   "total": 2.132
   },
   {
    "title": "Noblesse",
@@ -516,8 +516,8 @@
      "note": "Widely read on AniList"
     },
     "mangaupdates": {
-     "strength": 0.91,
-     "rank": 12,
+     "strength": 0.9175,
+     "rank": 11,
      "note": "8.57/10 from 2,378 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/snvji36/noblesse"
     }
@@ -529,7 +529,7 @@
    "malId": 29983,
    "score": 76,
    "agree": 2,
-   "total": 2.12
+   "total": 2.132
   },
   {
    "title": "Horimiya",
@@ -612,9 +612,9 @@
      "note": "Rated highly by AniList readers"
     },
     "mangaupdates": {
-     "strength": 0.925,
-     "rank": 10,
-     "note": "8.62/10 from 376 MangaUpdates readers",
+     "strength": 0.895,
+     "rank": 14,
+     "note": "8.53/10 from 377 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/q4a6wba/see-you-in-my-19th-life"
     }
    },
@@ -625,7 +625,7 @@
    "malId": 147062,
    "score": 81,
    "agree": 2,
-   "total": 1.904
+   "total": 1.856
   },
   {
    "title": "Dorohedoro",
@@ -910,7 +910,7 @@
     "mangaupdates": {
      "strength": 0.9925,
      "rank": 1,
-     "note": "9.02/10 from 287 MangaUpdates readers",
+     "note": "9.02/10 from 288 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/pa8eq28/reunion-2coin"
     }
    },
@@ -1095,7 +1095,7 @@
     "mangaupdates": {
      "strength": 0.97,
      "rank": 4,
-     "note": "8.76/10 from 297 MangaUpdates readers",
+     "note": "8.76/10 from 298 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/i96b052/taming-the-tiger"
     }
    },
@@ -1372,7 +1372,7 @@
     "mangaupdates": {
      "strength": 0.9325,
      "rank": 9,
-     "note": "8.74/10 from 1,273 MangaUpdates readers",
+     "note": "8.74/10 from 1,274 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/hefidju/akatsuki-no-yona"
     }
    },
@@ -1391,7 +1391,7 @@
     "mangaupdates": {
      "strength": 0.9325,
      "rank": 9,
-     "note": "8.63/10 from 259 MangaUpdates readers",
+     "note": "8.64/10 from 261 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/ohzywgh/trapped-haemuri"
     }
    },
@@ -1588,6 +1588,25 @@
    "total": 0.91
   },
   {
+   "title": "Legroom",
+   "signals": {
+    "mangaupdates": {
+     "strength": 0.91,
+     "rank": 12,
+     "note": "8.57/10 from 293 MangaUpdates readers",
+     "link": "https://www.mangaupdates.com/series/ss6fu0x/legroom"
+    }
+   },
+   "cover": "",
+   "category": "manhwa",
+   "year": 2024,
+   "anilistId": null,
+   "malId": null,
+   "score": null,
+   "agree": 1,
+   "total": 0.91
+  },
+  {
    "title": "Doraemon",
    "signals": {
     "mangaupdates": {
@@ -1607,18 +1626,18 @@
    "total": 0.9025
   },
   {
-   "title": "Legroom",
+   "title": "Annarasumanara",
    "signals": {
     "mangaupdates": {
      "strength": 0.9025,
      "rank": 13,
-     "note": "8.57/10 from 293 MangaUpdates readers",
-     "link": "https://www.mangaupdates.com/series/ss6fu0x/legroom"
+     "note": "8.56/10 from 1,690 MangaUpdates readers",
+     "link": "https://www.mangaupdates.com/series/7so3t9i/annarasumanara"
     }
    },
    "cover": "",
    "category": "manhwa",
-   "year": 2024,
+   "year": 2010,
    "anilistId": null,
    "malId": null,
    "score": null,
@@ -1676,25 +1695,6 @@
    "anilistId": 121565,
    "malId": 145539,
    "score": 85,
-   "agree": 1,
-   "total": 0.895
-  },
-  {
-   "title": "Annarasumanara",
-   "signals": {
-    "mangaupdates": {
-     "strength": 0.895,
-     "rank": 14,
-     "note": "8.56/10 from 1,690 MangaUpdates readers",
-     "link": "https://www.mangaupdates.com/series/7so3t9i/annarasumanara"
-    }
-   },
-   "cover": "",
-   "category": "manhwa",
-   "year": 2010,
-   "anilistId": null,
-   "malId": null,
-   "score": null,
    "agree": 1,
    "total": 0.895
   },
