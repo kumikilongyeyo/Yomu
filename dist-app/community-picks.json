@@ -1,6 +1,6 @@
 {
  "schema": "yomu.community-picks/1",
- "generatedAt": "2026-12-19T09:58:07.952Z",
+ "generatedAt": "2026-12-20T10:01:07.586Z",
  "sources": {
   "anilist": {
    "ok": true,
@@ -23,7 +23,7 @@
   }
  },
  "counts": {
-  "works": 374,
+  "works": 373,
   "picks": 120
  },
  "picks": [
@@ -182,7 +182,7 @@
     "mangaupdates": {
      "strength": 0.85,
      "rank": 20,
-     "note": "8.47/10 from 2,336 MangaUpdates readers",
+     "note": "8.47/10 from 2,337 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/6z1uqw7/solo-leveling"
     }
    },
@@ -300,8 +300,8 @@
      "note": "Widely read on AniList"
     },
     "mangaupdates": {
-     "strength": 0.82,
-     "rank": 24,
+     "strength": 0.8125,
+     "rank": 25,
      "note": "7.85/10 from 301 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/yjebcls/i-am-the-fated-villain"
     }
@@ -313,7 +313,7 @@
    "malId": null,
    "score": 77,
    "agree": 2,
-   "total": 2.72
+   "total": 2.708
   },
   {
    "title": "The Horizon",
@@ -374,7 +374,7 @@
     "mangaupdates": {
      "strength": 0.8125,
      "rank": 25,
-     "note": "8.43/10 from 864 MangaUpdates readers",
+     "note": "8.43/10 from 865 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/18xbor6/who-made-me-a-princess"
     }
    },
@@ -439,8 +439,8 @@
    "title": "Myst, Might, Mayhem",
    "signals": {
     "anilist": {
-     "strength": 0.73,
-     "rank": 18,
+     "strength": 0.715,
+     "rank": 19,
      "note": "Rated highly by AniList readers"
     },
     "mangaupdates": {
@@ -457,7 +457,7 @@
    "malId": 168980,
    "score": 84,
    "agree": 2,
-   "total": 2.252
+   "total": 2.228
   },
   {
    "title": "Martial Peak",
@@ -751,8 +751,8 @@
    "title": "How to Win My Husband Over",
    "signals": {
     "anilist": {
-     "strength": 0.34,
-     "rank": 44,
+     "strength": 0.325,
+     "rank": 45,
      "note": "Rated highly by AniList readers"
     },
     "mangaupdates": {
@@ -769,7 +769,7 @@
    "malId": 148234,
    "score": 82,
    "agree": 2,
-   "total": 1.436
+   "total": 1.412
   },
   {
    "title": "The Extra’s Academy Survival Guide",
@@ -1353,7 +1353,7 @@
     "mangaupdates": {
      "strength": 0.94,
      "rank": 8,
-     "note": "8.76/10 from 1,864 MangaUpdates readers",
+     "note": "8.76/10 from 1,865 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/ktr1ti2/20-seiki-shounen"
     }
    },
@@ -1372,7 +1372,7 @@
     "mangaupdates": {
      "strength": 0.9325,
      "rank": 9,
-     "note": "8.74/10 from 1,274 MangaUpdates readers",
+     "note": "8.74/10 from 1,275 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/hefidju/akatsuki-no-yona"
     }
    },
@@ -1749,7 +1749,7 @@
    "year": 2014,
    "anilistId": 85486,
    "malId": 75989,
-   "score": 77,
+   "score": 78,
    "agree": 1,
    "total": 0.88
   },
@@ -2219,7 +2219,7 @@
     "mangaupdates": {
      "strength": 0.8275,
      "rank": 23,
-     "note": "8.45/10 from 428 MangaUpdates readers",
+     "note": "8.45/10 from 429 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/m12y3ml/the-fantasie-of-a-stepmother"
     }
    },
