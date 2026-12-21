@@ -1,6 +1,6 @@
 {
  "schema": "yomu.community-picks/1",
- "generatedAt": "2026-12-20T10:01:07.586Z",
+ "generatedAt": "2026-12-21T11:41:39.191Z",
  "sources": {
   "anilist": {
    "ok": true,
@@ -23,7 +23,7 @@
   }
  },
  "counts": {
-  "works": 373,
+  "works": 374,
   "picks": 120
  },
  "picks": [
@@ -254,7 +254,7 @@
     "mangaupdates": {
      "strength": 0.9925,
      "rank": 1,
-     "note": "8.7/10 from 736 MangaUpdates readers",
+     "note": "8.7/10 from 737 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/tkrf8sc/chang-ge-xing"
     }
    },
@@ -278,7 +278,7 @@
     "mangaupdates": {
      "strength": 0.9625,
      "rank": 5,
-     "note": "8.71/10 from 833 MangaUpdates readers",
+     "note": "8.71/10 from 834 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/1vhzf5i/villains-are-destined-to-die"
     }
    },
@@ -566,7 +566,7 @@
     "mangaupdates": {
      "strength": 0.4375,
      "rank": 75,
-     "note": "8.53/10 from 973 MangaUpdates readers",
+     "note": "8.53/10 from 974 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/v5is1fi/spy-x-family"
     }
    },
@@ -590,7 +590,7 @@
     "mangaupdates": {
      "strength": 0.7375,
      "rank": 35,
-     "note": "8.37/10 from 487 MangaUpdates readers",
+     "note": "8.37/10 from 488 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/rez09u5/i-shall-master-this-family"
     }
    },
@@ -602,6 +602,30 @@
    "score": 82,
    "agree": 2,
    "total": 1.94
+  },
+  {
+   "title": "Kono Oto Tomare!",
+   "signals": {
+    "anilist": {
+     "strength": 0.535,
+     "rank": 31,
+     "note": "Rated highly by AniList readers"
+    },
+    "mangaupdates": {
+     "strength": 0.6325,
+     "rank": 49,
+     "note": "8.6/10 from 332 MangaUpdates readers",
+     "link": "https://www.mangaupdates.com/series/c6b40j8/kono-oto-tomare"
+    }
+   },
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx75143-qPFON51fyZpt.png",
+   "category": "manga",
+   "year": 2012,
+   "anilistId": 75143,
+   "malId": 45143,
+   "score": 88,
+   "agree": 2,
+   "total": 1.868
   },
   {
    "title": "See You in My 19th Life",
@@ -662,7 +686,7 @@
     "mangaupdates": {
      "strength": 0.535,
      "rank": 62,
-     "note": "8.22/10 from 317 MangaUpdates readers",
+     "note": "8.22/10 from 319 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/cnro3u3/the-stellar-swordmaster"
     }
    },
@@ -674,30 +698,6 @@
    "score": 83,
    "agree": 2,
    "total": 1.808
-  },
-  {
-   "title": "Kono Oto Tomare!",
-   "signals": {
-    "anilist": {
-     "strength": 0.49,
-     "rank": 34,
-     "note": "Rated highly by AniList readers"
-    },
-    "mangaupdates": {
-     "strength": 0.6325,
-     "rank": 49,
-     "note": "8.6/10 from 332 MangaUpdates readers",
-     "link": "https://www.mangaupdates.com/series/c6b40j8/kono-oto-tomare"
-    }
-   },
-   "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx75143-qPFON51fyZpt.png",
-   "category": "manga",
-   "year": 2012,
-   "anilistId": 75143,
-   "malId": 45143,
-   "score": 88,
-   "agree": 2,
-   "total": 1.796
   },
   {
    "title": "Death Note",
@@ -1066,7 +1066,7 @@
    "year": 2010,
    "anilistId": 85143,
    "malId": 122663,
-   "score": 81,
+   "score": 82,
    "agree": 1,
    "total": 0.97
   },
@@ -1477,6 +1477,24 @@
    "total": 0.925
   },
   {
+   "title": "Lord of Mysteries",
+   "signals": {
+    "anilist": {
+     "strength": 0.925,
+     "rank": 5,
+     "note": "Rated highly by AniList readers"
+    }
+   },
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx188249-Z9pRMdXVc4dh.png",
+   "category": "manhua",
+   "year": 2025,
+   "anilistId": 188249,
+   "malId": null,
+   "score": 84,
+   "agree": 1,
+   "total": 0.925
+  },
+  {
    "title": "Saezuru Tori wa Habatakanai",
    "signals": {
     "mangaupdates": {
@@ -1547,24 +1565,6 @@
    "anilistId": 63327,
    "malId": 33327,
    "score": 85,
-   "agree": 1,
-   "total": 0.91
-  },
-  {
-   "title": "Lord of Mysteries",
-   "signals": {
-    "anilist": {
-     "strength": 0.91,
-     "rank": 6,
-     "note": "Rated highly by AniList readers"
-    }
-   },
-   "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx188249-Z9pRMdXVc4dh.png",
-   "category": "manhua",
-   "year": 2025,
-   "anilistId": 188249,
-   "malId": null,
-   "score": 84,
    "agree": 1,
    "total": 0.91
   },
@@ -2200,7 +2200,7 @@
     "mangaupdates": {
      "strength": 0.8275,
      "rank": 23,
-     "note": "8.68/10 from 594 MangaUpdates readers",
+     "note": "8.68/10 from 595 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/wmjgub7/yagate-kimi-ni-naru"
     }
    },
