@@ -1,6 +1,6 @@
 {
  "schema": "yomu.community-picks/1",
- "generatedAt": "2026-12-21T11:41:39.191Z",
+ "generatedAt": "2026-12-22T11:21:06.989Z",
  "sources": {
   "anilist": {
    "ok": true,
@@ -86,7 +86,7 @@
     "mangaupdates": {
      "strength": 0.9775,
      "rank": 3,
-     "note": "8.82/10 from 965 MangaUpdates readers",
+     "note": "8.82/10 from 966 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/n50wl4o/omniscient-reader"
     }
    },
@@ -134,7 +134,7 @@
     "mangaupdates": {
      "strength": 1,
      "rank": 0,
-     "note": "8.96/10 from 1,899 MangaUpdates readers",
+     "note": "8.96/10 from 1,900 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/pklldyu/slam-dunk"
     }
    },
@@ -182,7 +182,7 @@
     "mangaupdates": {
      "strength": 0.85,
      "rank": 20,
-     "note": "8.47/10 from 2,337 MangaUpdates readers",
+     "note": "8.47/10 from 2,338 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/6z1uqw7/solo-leveling"
     }
    },
@@ -302,7 +302,7 @@
     "mangaupdates": {
      "strength": 0.8125,
      "rank": 25,
-     "note": "7.85/10 from 301 MangaUpdates readers",
+     "note": "7.85/10 from 302 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/yjebcls/i-am-the-fated-villain"
     }
    },
@@ -415,8 +415,8 @@
    "title": "Absolute Regression",
    "signals": {
     "anilist": {
-     "strength": 0.58,
-     "rank": 28,
+     "strength": 0.565,
+     "rank": 29,
      "note": "Rated highly by AniList readers"
     },
     "mangaupdates": {
@@ -433,14 +433,14 @@
    "malId": 172750,
    "score": 83,
    "agree": 2,
-   "total": 2.3
+   "total": 2.276
   },
   {
    "title": "Myst, Might, Mayhem",
    "signals": {
     "anilist": {
-     "strength": 0.715,
-     "rank": 19,
+     "strength": 0.73,
+     "rank": 18,
      "note": "Rated highly by AniList readers"
     },
     "mangaupdates": {
@@ -457,7 +457,7 @@
    "malId": 168980,
    "score": 84,
    "agree": 2,
-   "total": 2.228
+   "total": 2.252
   },
   {
    "title": "Martial Peak",
@@ -590,7 +590,7 @@
     "mangaupdates": {
      "strength": 0.7375,
      "rank": 35,
-     "note": "8.37/10 from 488 MangaUpdates readers",
+     "note": "8.37/10 from 489 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/rez09u5/i-shall-master-this-family"
     }
    },
@@ -679,14 +679,14 @@
    "title": "The Stellar Swordmaster",
    "signals": {
     "anilist": {
-     "strength": 0.595,
-     "rank": 27,
+     "strength": 0.58,
+     "rank": 28,
      "note": "Rated highly by AniList readers"
     },
     "mangaupdates": {
      "strength": 0.535,
      "rank": 62,
-     "note": "8.22/10 from 319 MangaUpdates readers",
+     "note": "8.22/10 from 320 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/cnro3u3/the-stellar-swordmaster"
     }
    },
@@ -697,7 +697,7 @@
    "malId": 163116,
    "score": 83,
    "agree": 2,
-   "total": 1.808
+   "total": 1.784
   },
   {
    "title": "Death Note",
@@ -1924,7 +1924,7 @@
     "mangaupdates": {
      "strength": 0.865,
      "rank": 18,
-     "note": "8.49/10 from 313 MangaUpdates readers",
+     "note": "8.49/10 from 314 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/8bsumye/you-get-me-going"
     }
    },
@@ -2264,7 +2264,7 @@
    "year": 2020,
    "anilistId": 120980,
    "malId": 147863,
-   "score": 81,
+   "score": 80,
    "agree": 1,
    "total": 0.82
   },
