@@ -1,6 +1,6 @@
 {
  "schema": "yomu.community-picks/1",
- "generatedAt": "2026-12-22T11:21:06.989Z",
+ "generatedAt": "2026-12-23T11:21:47.325Z",
  "sources": {
   "anilist": {
    "ok": true,
@@ -23,7 +23,7 @@
   }
  },
  "counts": {
-  "works": 374,
+  "works": 373,
   "picks": 120
  },
  "picks": [
@@ -62,7 +62,7 @@
     "mangaupdates": {
      "strength": 0.9925,
      "rank": 1,
-     "note": "8.96/10 from 1,947 MangaUpdates readers",
+     "note": "8.96/10 from 1,948 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/su6blie/vagabond"
     }
    },
@@ -158,7 +158,7 @@
     "mangaupdates": {
      "strength": 0.94,
      "rank": 8,
-     "note": "8.64/10 from 433 MangaUpdates readers",
+     "note": "8.64/10 from 435 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/gcls85m/the-knight-only-lives-today"
     }
    },
@@ -182,7 +182,7 @@
     "mangaupdates": {
      "strength": 0.85,
      "rank": 20,
-     "note": "8.47/10 from 2,338 MangaUpdates readers",
+     "note": "8.47/10 from 2,340 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/6z1uqw7/solo-leveling"
     }
    },
@@ -230,7 +230,7 @@
     "mangaupdates": {
      "strength": 0.8425,
      "rank": 21,
-     "note": "7.85/10 from 319 MangaUpdates readers",
+     "note": "7.85/10 from 320 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/1ooc3x6/the-devil-butler"
     }
    },
@@ -350,7 +350,7 @@
     "mangaupdates": {
      "strength": 0.895,
      "rank": 14,
-     "note": "8.72/10 from 883 MangaUpdates readers",
+     "note": "8.72/10 from 884 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/ul2du3n/haikyu"
     }
    },
@@ -374,7 +374,7 @@
     "mangaupdates": {
      "strength": 0.8125,
      "rank": 25,
-     "note": "8.43/10 from 865 MangaUpdates readers",
+     "note": "8.43/10 from 867 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/18xbor6/who-made-me-a-princess"
     }
    },
@@ -727,14 +727,14 @@
    "title": "The Reason Why Raeliana Ended Up at the Duke's Mansion",
    "signals": {
     "anilist": {
-     "strength": 0.295,
-     "rank": 47,
+     "strength": 0.28,
+     "rank": 48,
      "note": "Widely read on AniList"
     },
     "mangaupdates": {
      "strength": 0.7,
      "rank": 40,
-     "note": "8.33/10 from 849 MangaUpdates readers",
+     "note": "8.33/10 from 850 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/d5ohj6w/the-reason-why-raeliana-ended-up-at-the-duke-s-mansion"
     }
    },
@@ -745,14 +745,14 @@
    "malId": 118646,
    "score": 81,
    "agree": 2,
-   "total": 1.592
+   "total": 1.568
   },
   {
    "title": "How to Win My Husband Over",
    "signals": {
     "anilist": {
-     "strength": 0.325,
-     "rank": 45,
+     "strength": 0.31,
+     "rank": 46,
      "note": "Rated highly by AniList readers"
     },
     "mangaupdates": {
@@ -769,7 +769,7 @@
    "malId": 148234,
    "score": 82,
    "agree": 2,
-   "total": 1.412
+   "total": 1.388
   },
   {
    "title": "The Extra’s Academy Survival Guide",
@@ -910,7 +910,7 @@
     "mangaupdates": {
      "strength": 0.9925,
      "rank": 1,
-     "note": "9.02/10 from 288 MangaUpdates readers",
+     "note": "9.02/10 from 290 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/pa8eq28/reunion-2coin"
     }
    },
@@ -1066,7 +1066,7 @@
    "year": 2010,
    "anilistId": 85143,
    "malId": 122663,
-   "score": 82,
+   "score": 81,
    "agree": 1,
    "total": 0.97
   },
@@ -1076,7 +1076,7 @@
     "mangaupdates": {
      "strength": 0.97,
      "rank": 4,
-     "note": "8.77/10 from 2,170 MangaUpdates readers",
+     "note": "8.77/10 from 2,171 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/auem2hr/yotsuba-to"
     }
    },
@@ -1095,7 +1095,7 @@
     "mangaupdates": {
      "strength": 0.97,
      "rank": 4,
-     "note": "8.76/10 from 298 MangaUpdates readers",
+     "note": "8.76/10 from 299 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/i96b052/taming-the-tiger"
     }
    },
@@ -1353,7 +1353,7 @@
     "mangaupdates": {
      "strength": 0.94,
      "rank": 8,
-     "note": "8.76/10 from 1,865 MangaUpdates readers",
+     "note": "8.76/10 from 1,866 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/ktr1ti2/20-seiki-shounen"
     }
    },
@@ -1391,7 +1391,7 @@
     "mangaupdates": {
      "strength": 0.9325,
      "rank": 9,
-     "note": "8.64/10 from 261 MangaUpdates readers",
+     "note": "8.64/10 from 262 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/ohzywgh/trapped-haemuri"
     }
    },
