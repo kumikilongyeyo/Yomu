@@ -1,6 +1,6 @@
 {
  "schema": "yomu.community-picks/1",
- "generatedAt": "2026-12-24T11:21:25.265Z",
+ "generatedAt": "2026-12-25T11:27:23.985Z",
  "sources": {
   "anilist": {
    "ok": true,
@@ -23,7 +23,7 @@
   }
  },
  "counts": {
-  "works": 374,
+  "works": 373,
   "picks": 120
  },
  "picks": [
@@ -124,54 +124,6 @@
    "total": 3.128
   },
   {
-   "title": "Slam Dunk",
-   "signals": {
-    "anilist": {
-     "strength": 0.865,
-     "rank": 9,
-     "note": "Rated highly by AniList readers"
-    },
-    "mangaupdates": {
-     "strength": 1,
-     "rank": 0,
-     "note": "8.96/10 from 1,900 MangaUpdates readers",
-     "link": "https://www.mangaupdates.com/series/pklldyu/slam-dunk"
-    }
-   },
-   "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx30051-5KJyPlO7z5F4.png",
-   "category": "manga",
-   "year": 1990,
-   "anilistId": 30051,
-   "malId": 51,
-   "score": 90,
-   "agree": 2,
-   "total": 2.984
-  },
-  {
-   "title": "The Knight Only Lives Today",
-   "signals": {
-    "anilist": {
-     "strength": 0.91,
-     "rank": 6,
-     "note": "Rated highly by AniList readers"
-    },
-    "mangaupdates": {
-     "strength": 0.94,
-     "rank": 8,
-     "note": "8.64/10 from 436 MangaUpdates readers",
-     "link": "https://www.mangaupdates.com/series/gcls85m/the-knight-only-lives-today"
-    }
-   },
-   "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx177706-3r8dnAr8Prjq.jpg",
-   "category": "manhwa",
-   "year": 2024,
-   "anilistId": 177706,
-   "malId": 170427,
-   "score": 85,
-   "agree": 2,
-   "total": 2.96
-  },
-  {
    "title": "Solo Leveling",
    "signals": {
     "anilist": {
@@ -218,6 +170,54 @@
    "score": 77,
    "agree": 2,
    "total": 2.96
+  },
+  {
+   "title": "The Knight Only Lives Today",
+   "signals": {
+    "anilist": {
+     "strength": 0.91,
+     "rank": 6,
+     "note": "Rated highly by AniList readers"
+    },
+    "mangaupdates": {
+     "strength": 0.9325,
+     "rank": 9,
+     "note": "8.64/10 from 436 MangaUpdates readers",
+     "link": "https://www.mangaupdates.com/series/gcls85m/the-knight-only-lives-today"
+    }
+   },
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx177706-3r8dnAr8Prjq.jpg",
+   "category": "manhwa",
+   "year": 2024,
+   "anilistId": 177706,
+   "malId": 170427,
+   "score": 85,
+   "agree": 2,
+   "total": 2.948
+  },
+  {
+   "title": "Slam Dunk",
+   "signals": {
+    "anilist": {
+     "strength": 0.835,
+     "rank": 11,
+     "note": "Rated highly by AniList readers"
+    },
+    "mangaupdates": {
+     "strength": 1,
+     "rank": 0,
+     "note": "8.96/10 from 1,900 MangaUpdates readers",
+     "link": "https://www.mangaupdates.com/series/pklldyu/slam-dunk"
+    }
+   },
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx30051-5KJyPlO7z5F4.png",
+   "category": "manga",
+   "year": 1990,
+   "anilistId": 30051,
+   "malId": 51,
+   "score": 90,
+   "agree": 2,
+   "total": 2.936
   },
   {
    "title": "The Devil Butler",
@@ -276,8 +276,8 @@
      "note": "Rated highly by AniList readers"
     },
     "mangaupdates": {
-     "strength": 0.9625,
-     "rank": 5,
+     "strength": 0.955,
+     "rank": 6,
      "note": "8.71/10 from 835 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/1vhzf5i/villains-are-destined-to-die"
     }
@@ -289,7 +289,7 @@
    "malId": 133641,
    "score": 84,
    "agree": 2,
-   "total": 2.852
+   "total": 2.84
   },
   {
    "title": "I Am The Fated Villain",
@@ -422,7 +422,7 @@
     "mangaupdates": {
      "strength": 0.8575,
      "rank": 19,
-     "note": "8.48/10 from 290 MangaUpdates readers",
+     "note": "8.48/10 from 291 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/xutrph6/absolute-regression"
     }
    },
@@ -439,8 +439,8 @@
    "title": "Myst, Might, Mayhem",
    "signals": {
     "anilist": {
-     "strength": 0.73,
-     "rank": 18,
+     "strength": 0.715,
+     "rank": 19,
      "note": "Rated highly by AniList readers"
     },
     "mangaupdates": {
@@ -457,7 +457,7 @@
    "malId": 168980,
    "score": 84,
    "agree": 2,
-   "total": 2.252
+   "total": 2.228
   },
   {
    "title": "Martial Peak",
@@ -636,8 +636,8 @@
      "note": "Rated highly by AniList readers"
     },
     "mangaupdates": {
-     "strength": 0.895,
-     "rank": 14,
+     "strength": 0.8875,
+     "rank": 15,
      "note": "8.53/10 from 377 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/q4a6wba/see-you-in-my-19th-life"
     }
@@ -649,7 +649,7 @@
    "malId": 147062,
    "score": 81,
    "agree": 2,
-   "total": 1.856
+   "total": 1.844
   },
   {
    "title": "Dorohedoro",
@@ -686,7 +686,7 @@
     "mangaupdates": {
      "strength": 0.535,
      "rank": 62,
-     "note": "8.22/10 from 320 MangaUpdates readers",
+     "note": "8.22/10 from 321 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/cnro3u3/the-stellar-swordmaster"
     }
    },
@@ -782,7 +782,7 @@
     "mangaupdates": {
      "strength": 0.3925,
      "rank": 81,
-     "note": "8.16/10 from 407 MangaUpdates readers",
+     "note": "8.16/10 from 408 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/iy9ya7q/the-extra-s-academy-survival-guide"
     }
    },
@@ -1128,6 +1128,25 @@
    "total": 0.9625
   },
   {
+   "title": "Smyrna & Capri",
+   "signals": {
+    "mangaupdates": {
+     "strength": 0.9625,
+     "rank": 5,
+     "note": "8.72/10 from 386 MangaUpdates readers",
+     "link": "https://www.mangaupdates.com/series/8b7t1sj/smyrna-capri"
+    }
+   },
+   "cover": "",
+   "category": "manhwa",
+   "year": 2022,
+   "anilistId": null,
+   "malId": null,
+   "score": null,
+   "agree": 1,
+   "total": 0.9625
+  },
+  {
    "title": "One Piece",
    "signals": {
     "anilist": {
@@ -1201,25 +1220,6 @@
    "total": 0.955
   },
   {
-   "title": "Smyrna & Capri",
-   "signals": {
-    "mangaupdates": {
-     "strength": 0.955,
-     "rank": 6,
-     "note": "8.71/10 from 384 MangaUpdates readers",
-     "link": "https://www.mangaupdates.com/series/8b7t1sj/smyrna-capri"
-    }
-   },
-   "cover": "",
-   "category": "manhwa",
-   "year": 2022,
-   "anilistId": null,
-   "malId": null,
-   "score": null,
-   "agree": 1,
-   "total": 0.955
-  },
-  {
    "title": "Otoyomegatari",
    "signals": {
     "mangaupdates": {
@@ -1232,25 +1232,6 @@
    "cover": "",
    "category": "manga",
    "year": 2008,
-   "anilistId": null,
-   "malId": null,
-   "score": null,
-   "agree": 1,
-   "total": 0.9475
-  },
-  {
-   "title": "Bring the Love",
-   "signals": {
-    "mangaupdates": {
-     "strength": 0.9475,
-     "rank": 7,
-     "note": "8.68/10 from 316 MangaUpdates readers",
-     "link": "https://www.mangaupdates.com/series/x85llom/bring-the-love"
-    }
-   },
-   "cover": "",
-   "category": "manhwa",
-   "year": 2019,
    "anilistId": null,
    "malId": null,
    "score": null,
@@ -1367,6 +1348,25 @@
    "total": 0.94
   },
   {
+   "title": "Bring the Love",
+   "signals": {
+    "mangaupdates": {
+     "strength": 0.94,
+     "rank": 8,
+     "note": "8.68/10 from 316 MangaUpdates readers",
+     "link": "https://www.mangaupdates.com/series/x85llom/bring-the-love"
+    }
+   },
+   "cover": "",
+   "category": "manhwa",
+   "year": 2019,
+   "anilistId": null,
+   "malId": null,
+   "score": null,
+   "agree": 1,
+   "total": 0.94
+  },
+  {
    "title": "Akatsuki no Yona",
    "signals": {
     "mangaupdates": {
@@ -1379,25 +1379,6 @@
    "cover": "",
    "category": "manga",
    "year": 2009,
-   "anilistId": null,
-   "malId": null,
-   "score": null,
-   "agree": 1,
-   "total": 0.9325
-  },
-  {
-   "title": "Trapped (Haemuri)",
-   "signals": {
-    "mangaupdates": {
-     "strength": 0.9325,
-     "rank": 9,
-     "note": "8.64/10 from 262 MangaUpdates readers",
-     "link": "https://www.mangaupdates.com/series/ohzywgh/trapped-haemuri"
-    }
-   },
-   "cover": "",
-   "category": "manhwa",
-   "year": 2019,
    "anilistId": null,
    "malId": null,
    "score": null,
@@ -1507,6 +1488,25 @@
    "cover": "",
    "category": "manga",
    "year": 2011,
+   "anilistId": null,
+   "malId": null,
+   "score": null,
+   "agree": 1,
+   "total": 0.925
+  },
+  {
+   "title": "Trapped (Haemuri)",
+   "signals": {
+    "mangaupdates": {
+     "strength": 0.925,
+     "rank": 10,
+     "note": "8.64/10 from 262 MangaUpdates readers",
+     "link": "https://www.mangaupdates.com/series/ohzywgh/trapped-haemuri"
+    }
+   },
+   "cover": "",
+   "category": "manhwa",
+   "year": 2019,
    "anilistId": null,
    "malId": null,
    "score": null,
@@ -1718,7 +1718,7 @@
    "total": 0.8875
   },
   {
-   "title": "Vinland Saga",
+   "title": "Fata Morgana no Yakata: Anata no Genten ni Itaru Monogatari",
    "signals": {
     "anilist": {
      "strength": 0.88,
@@ -1726,11 +1726,11 @@
      "note": "Rated highly by AniList readers"
     }
    },
-   "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx30642-0mjRDkf4THpo.jpg",
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx110992-ROmqSnw0QDTK.jpg",
    "category": "manga",
-   "year": 2005,
-   "anilistId": 30642,
-   "malId": 642,
+   "year": 2014,
+   "anilistId": 110992,
+   "malId": 102875,
    "score": 90,
    "agree": 1,
    "total": 0.88
@@ -1808,6 +1808,24 @@
    "score": null,
    "agree": 1,
    "total": 0.8725
+  },
+  {
+   "title": "Vinland Saga",
+   "signals": {
+    "anilist": {
+     "strength": 0.865,
+     "rank": 9,
+     "note": "Rated highly by AniList readers"
+    }
+   },
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx30642-0mjRDkf4THpo.jpg",
+   "category": "manga",
+   "year": 2005,
+   "anilistId": 30642,
+   "malId": 642,
+   "score": 90,
+   "agree": 1,
+   "total": 0.865
   },
   {
    "title": "One-Punch Man",
@@ -1938,7 +1956,7 @@
    "total": 0.865
   },
   {
-   "title": "Fata Morgana no Yakata: Anata no Genten ni Itaru Monogatari",
+   "title": "Owarimonogatari: End Tale",
    "signals": {
     "anilist": {
      "strength": 0.85,
@@ -1946,11 +1964,11 @@
      "note": "Rated highly by AniList readers"
     }
    },
-   "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx110992-ROmqSnw0QDTK.jpg",
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx143747-dxRIq37Odflm.jpg",
    "category": "manga",
-   "year": 2014,
-   "anilistId": 110992,
-   "malId": 102875,
+   "year": 2013,
+   "anilistId": 143747,
+   "malId": null,
    "score": 90,
    "agree": 1,
    "total": 0.85
@@ -2083,24 +2101,6 @@
    "score": null,
    "agree": 1,
    "total": 0.8425
-  },
-  {
-   "title": "Owarimonogatari: End Tale",
-   "signals": {
-    "anilist": {
-     "strength": 0.835,
-     "rank": 11,
-     "note": "Rated highly by AniList readers"
-    }
-   },
-   "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx143747-dxRIq37Odflm.jpg",
-   "category": "manga",
-   "year": 2013,
-   "anilistId": 143747,
-   "malId": null,
-   "score": 90,
-   "agree": 1,
-   "total": 0.835
   },
   {
    "title": "Wind Breaker",
@@ -2264,7 +2264,7 @@
    "year": 2020,
    "anilistId": 120980,
    "malId": 147863,
-   "score": 81,
+   "score": 80,
    "agree": 1,
    "total": 0.82
   },
@@ -2329,7 +2329,7 @@
     "mangaupdates": {
      "strength": 0.82,
      "rank": 24,
-     "note": "8.45/10 from 433 MangaUpdates readers",
+     "note": "8.45/10 from 434 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/utubdan/roxana"
     }
    },
