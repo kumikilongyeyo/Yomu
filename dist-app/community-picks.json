@@ -1,6 +1,6 @@
 {
  "schema": "yomu.community-picks/1",
- "generatedAt": "2026-12-25T11:27:23.985Z",
+ "generatedAt": "2026-12-26T10:54:40.091Z",
  "sources": {
   "anilist": {
    "ok": true,
@@ -86,7 +86,7 @@
     "mangaupdates": {
      "strength": 0.9775,
      "rank": 3,
-     "note": "8.82/10 from 967 MangaUpdates readers",
+     "note": "8.82/10 from 969 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/n50wl4o/omniscient-reader"
     }
    },
@@ -134,7 +134,7 @@
     "mangaupdates": {
      "strength": 0.85,
      "rank": 20,
-     "note": "8.47/10 from 2,340 MangaUpdates readers",
+     "note": "8.47/10 from 2,341 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/6z1uqw7/solo-leveling"
     }
    },
@@ -278,7 +278,7 @@
     "mangaupdates": {
      "strength": 0.955,
      "rank": 6,
-     "note": "8.71/10 from 835 MangaUpdates readers",
+     "note": "8.71/10 from 836 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/1vhzf5i/villains-are-destined-to-die"
     }
    },
@@ -300,9 +300,9 @@
      "note": "Widely read on AniList"
     },
     "mangaupdates": {
-     "strength": 0.8125,
-     "rank": 25,
-     "note": "7.85/10 from 302 MangaUpdates readers",
+     "strength": 0.745,
+     "rank": 34,
+     "note": "7.76/10 from 303 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/yjebcls/i-am-the-fated-villain"
     }
    },
@@ -313,7 +313,7 @@
    "malId": null,
    "score": 77,
    "agree": 2,
-   "total": 2.708
+   "total": 2.6
   },
   {
    "title": "The Horizon",
@@ -374,7 +374,7 @@
     "mangaupdates": {
      "strength": 0.8125,
      "rank": 25,
-     "note": "8.43/10 from 867 MangaUpdates readers",
+     "note": "8.43/10 from 868 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/18xbor6/who-made-me-a-princess"
     }
    },
@@ -383,6 +383,30 @@
    "year": 2017,
    "anilistId": 107521,
    "malId": 121269,
+   "score": 83,
+   "agree": 2,
+   "total": 2.348
+  },
+  {
+   "title": "Absolute Regression",
+   "signals": {
+    "anilist": {
+     "strength": 0.61,
+     "rank": 26,
+     "note": "Rated highly by AniList readers"
+    },
+    "mangaupdates": {
+     "strength": 0.8575,
+     "rank": 19,
+     "note": "8.48/10 from 292 MangaUpdates readers",
+     "link": "https://www.mangaupdates.com/series/xutrph6/absolute-regression"
+    }
+   },
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx180891-ZBbyOWSYI41R.jpg",
+   "category": "manhwa",
+   "year": 2024,
+   "anilistId": 180891,
+   "malId": 172750,
    "score": 83,
    "agree": 2,
    "total": 2.348
@@ -410,30 +434,6 @@
    "score": 77,
    "agree": 2,
    "total": 2.324
-  },
-  {
-   "title": "Absolute Regression",
-   "signals": {
-    "anilist": {
-     "strength": 0.565,
-     "rank": 29,
-     "note": "Rated highly by AniList readers"
-    },
-    "mangaupdates": {
-     "strength": 0.8575,
-     "rank": 19,
-     "note": "8.48/10 from 291 MangaUpdates readers",
-     "link": "https://www.mangaupdates.com/series/xutrph6/absolute-regression"
-    }
-   },
-   "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx180891-ZBbyOWSYI41R.jpg",
-   "category": "manhwa",
-   "year": 2024,
-   "anilistId": 180891,
-   "malId": 172750,
-   "score": 83,
-   "agree": 2,
-   "total": 2.276
   },
   {
    "title": "Myst, Might, Mayhem",
@@ -628,6 +628,30 @@
    "total": 1.868
   },
   {
+   "title": "Dorohedoro",
+   "signals": {
+    "anilist": {
+     "strength": 0.445,
+     "rank": 37,
+     "note": "Widely read on AniList"
+    },
+    "mangaupdates": {
+     "strength": 0.7075,
+     "rank": 39,
+     "note": "8.64/10 from 1,100 MangaUpdates readers",
+     "link": "https://www.mangaupdates.com/series/xfuhued/dorohedoro"
+    }
+   },
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx31133-Jx6map3Oidz1.png",
+   "category": "manga",
+   "year": 2000,
+   "anilistId": 31133,
+   "malId": 1133,
+   "score": 86,
+   "agree": 2,
+   "total": 1.844
+  },
+  {
    "title": "See You in My 19th Life",
    "signals": {
     "anilist": {
@@ -652,54 +676,6 @@
    "total": 1.844
   },
   {
-   "title": "Dorohedoro",
-   "signals": {
-    "anilist": {
-     "strength": 0.43,
-     "rank": 38,
-     "note": "Widely read on AniList"
-    },
-    "mangaupdates": {
-     "strength": 0.7075,
-     "rank": 39,
-     "note": "8.64/10 from 1,100 MangaUpdates readers",
-     "link": "https://www.mangaupdates.com/series/xfuhued/dorohedoro"
-    }
-   },
-   "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx31133-Jx6map3Oidz1.png",
-   "category": "manga",
-   "year": 2000,
-   "anilistId": 31133,
-   "malId": 1133,
-   "score": 86,
-   "agree": 2,
-   "total": 1.82
-  },
-  {
-   "title": "The Stellar Swordmaster",
-   "signals": {
-    "anilist": {
-     "strength": 0.58,
-     "rank": 28,
-     "note": "Rated highly by AniList readers"
-    },
-    "mangaupdates": {
-     "strength": 0.535,
-     "rank": 62,
-     "note": "8.22/10 from 321 MangaUpdates readers",
-     "link": "https://www.mangaupdates.com/series/cnro3u3/the-stellar-swordmaster"
-    }
-   },
-   "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx170400-yMIuOIboWuoO.jpg",
-   "category": "manhwa",
-   "year": 2023,
-   "anilistId": 170400,
-   "malId": 163116,
-   "score": 83,
-   "agree": 2,
-   "total": 1.784
-  },
-  {
    "title": "Death Note",
    "signals": {
     "anilist": {
@@ -722,6 +698,30 @@
    "score": 84,
    "agree": 2,
    "total": 1.772
+  },
+  {
+   "title": "The Stellar Swordmaster",
+   "signals": {
+    "anilist": {
+     "strength": 0.565,
+     "rank": 29,
+     "note": "Rated highly by AniList readers"
+    },
+    "mangaupdates": {
+     "strength": 0.535,
+     "rank": 62,
+     "note": "8.22/10 from 321 MangaUpdates readers",
+     "link": "https://www.mangaupdates.com/series/cnro3u3/the-stellar-swordmaster"
+    }
+   },
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx170400-yMIuOIboWuoO.jpg",
+   "category": "manhwa",
+   "year": 2023,
+   "anilistId": 170400,
+   "malId": 163116,
+   "score": 83,
+   "agree": 2,
+   "total": 1.76
   },
   {
    "title": "The Reason Why Raeliana Ended Up at the Duke's Mansion",
@@ -751,8 +751,8 @@
    "title": "How to Win My Husband Over",
    "signals": {
     "anilist": {
-     "strength": 0.31,
-     "rank": 46,
+     "strength": 0.325,
+     "rank": 45,
      "note": "Rated highly by AniList readers"
     },
     "mangaupdates": {
@@ -769,7 +769,7 @@
    "malId": 148234,
    "score": 82,
    "agree": 2,
-   "total": 1.388
+   "total": 1.412
   },
   {
    "title": "The Extra’s Academy Survival Guide",
@@ -782,7 +782,7 @@
     "mangaupdates": {
      "strength": 0.3925,
      "rank": 81,
-     "note": "8.16/10 from 408 MangaUpdates readers",
+     "note": "8.16/10 from 410 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/iy9ya7q/the-extra-s-academy-survival-guide"
     }
    },
@@ -910,7 +910,7 @@
     "mangaupdates": {
      "strength": 0.9925,
      "rank": 1,
-     "note": "9.02/10 from 290 MangaUpdates readers",
+     "note": "9.02/10 from 291 MangaUpdates readers",
      "link": "https://www.mangaupdates.com/series/pa8eq28/reunion-2coin"
     }
    },
